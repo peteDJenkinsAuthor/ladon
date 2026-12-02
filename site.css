@@ -1,0 +1,62 @@
+/* VOICE occasion: product site for a night-watch app, under Ghosted Technologies
+   IDEA the app's own screen at night: black ground, neon pink dragon, blue glow
+   PICTURE a spare phone on a shelf streaming to your phone, drawn as two devices linked by a glowing line
+   COLOUR black ground, ink #f6eefa, pink #E8338F, purple #8B2FD9, neon blue #1E7BFF (Pete's brand, fixed palette)
+   TYPE Orbitron 700 display + Inter text
+   LAYOUT laptop: title left, two-phone picture right; phone: title, picture, buttons */
+:root{color-scheme:dark;--bg:#000;--card:#140b1c;--card2:#1d1029;--line:#3a2250;--ink:#f6eefa;--muted:#b9a3c8;--pink:#E8338F;--purple:#8B2FD9;--blue:#1E7BFF;--warn:#ffb347}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:#ff7cc0}
+a:hover{color:#fff}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.1;letter-spacing:-.01em;margin:0}
+h2{font:700 clamp(26px,3.6vw,40px)/1.1 Orbitron,Inter,sans-serif;margin-bottom:14px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,84px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.muted{color:var(--muted)}
+.lead{font-size:clamp(17px,1.8vw,20px);color:#e3d3ee;max-width:34em}
+
+/* header */
+.nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.86);backdrop-filter:blur(8px);border-bottom:1px solid #1f1230;padding-block:10px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:8px}
+.brand b{font:700 18px Orbitron,sans-serif;letter-spacing:.08em;color:var(--pink);text-shadow:0 0 10px rgba(30,123,255,.9)}
+.nav nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+.nav nav a{color:var(--muted);text-decoration:none;padding:6px 0}
+@media(max-width:600px){.nav nav{gap:2px 14px;font-size:14px;margin-left:0}}
+.nav nav a:hover,.nav nav a[aria-current]{color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:14px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--pink),var(--purple));box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 24px rgba(232,51,143,.35)}
+.btn:hover{color:#fff;filter:brightness(1.12)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--ink)}
+.btn.ghost:hover{border-color:var(--pink)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+
+/* wordmark */
+.wordmark{font:700 clamp(54px,9vw,104px)/1 Orbitron,sans-serif;letter-spacing:.06em;color:var(--pink);text-shadow:0 0 6px rgba(30,123,255,.95),0 0 22px rgba(30,123,255,.75),0 0 48px rgba(30,123,255,.45);margin:6px 0 16px}
+
+/* cards and grids */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{background:var(--card);border:1px solid #2a1840;border-radius:16px;padding:20px}
+.card p{color:var(--muted);margin:0}
+.ico{width:40px;height:40px;margin-bottom:12px;color:var(--pink)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;background:#2a1640;color:#e9c6ff;margin-left:6px;vertical-align:2px}
+.tag.soon{background:#0f2447;color:#9cc4ff}
+.note{border-left:3px solid var(--blue);background:#0a1224;padding:12px 16px;border-radius:0 12px 12px 0;color:#d7e5ff;margin:16px 0}
+.note.warn{border-color:var(--warn);background:#1f1608;color:#ffe2bd}
+.draft{background:#2a1640;color:#f3d7ff;text-align:center;font-size:14px;padding:8px 16px}
+
+/* footer */
+footer{border-top:1px solid #1f1230;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;gap:16px 32px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
+footer strong{color:var(--ink)}
+footer a{color:var(--muted)}
+.gt{font:700 15px Orbitron,sans-serif;letter-spacing:.06em;color:var(--ink)}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}

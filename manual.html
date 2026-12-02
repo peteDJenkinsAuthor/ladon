@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ladon User Manual</title>
+<meta name="description" content="How to install and use Ladon, the security camera app from Ghosted Technologies.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+.mhead{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.mhead img{width:96px;border-radius:12px}
+.mhead h1{font:700 clamp(32px,5vw,52px)/1.05 Orbitron,sans-serif;color:var(--pink);text-shadow:0 0 18px rgba(30,123,255,.7)}
+.layout{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.layout{grid-template-columns:240px minmax(0,1fr)}}
+.toc{font-size:15px}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li{counter-increment:t}
+.toc a{display:block;padding:6px 0 6px 12px;border-left:2px solid #22142f;color:var(--muted);text-decoration:none}
+.toc a::before{content:counter(t) ". ";color:#6f5a80}
+.toc a:hover{color:var(--ink);border-color:var(--pink)}
+@media(min-width:960px){.toc{position:sticky;top:76px;align-self:start}}
+@media(max-width:959px){.toc{background:var(--card);border:1px solid #2a1840;border-radius:16px;padding:16px}.toc ol{columns:2;column-gap:20px}}
+@media(max-width:520px){.toc ol{columns:1}}
+.doc{max-width:760px}
+.doc section{padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid #1f1230;scroll-margin-top:80px}
+.doc section:last-child{border-bottom:0}
+.doc h2{font-size:clamp(24px,3vw,32px)}
+.doc h3{margin-top:22px}
+.doc p,.doc li{color:#e0d2ea}
+.doc ol,.doc ul{padding-left:22px}
+.doc li{margin-bottom:8px}
+.k{display:inline-block;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:0 8px;font-weight:600;color:var(--ink);white-space:nowrap}
+.tbl{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #22142f;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td:first-child{white-space:nowrap;font-weight:600}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:16px 0}
+.flow div{background:var(--card);border:1px solid #2a1840;border-radius:12px;padding:12px;font-size:14px;color:var(--muted)}
+.flow b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}td:first-child{white-space:normal}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="favicon.png" alt=""><b>LADON</b></a>
+    <nav>
+      <a href="./#how">How it works</a>
+      <a href="./#features">Features</a>
+      <a href="./#download">Download</a>
+      <a href="manual.html" aria-current="page">User manual</a>
+      <a href="./#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band" style="padding-bottom:24px">
+  <div class="wrap mhead">
+    <img src="ladon-mark.jpg" alt="Ladon dragon logo">
+    <div>
+      <h1>User manual</h1>
+      <p class="muted" style="margin-top:8px">Ladon version 0.1.6 for Android · Ghosted Technologies · Updated December 2026</p>
+    </div>
+  </div>
+</section>
+
+<div class="band" style="padding-top:8px">
+<div class="wrap layout">
+
+<nav class="toc" aria-label="Contents">
+  <ol>
+    <li><a href="#start">Before you start</a></li>
+    <li><a href="#install">Install Ladon</a></li>
+    <li><a href="#camera">Set up a camera</a></li>
+    <li><a href="#add">Add a camera to your phone</a></li>
+    <li><a href="#list">Your camera list</a></li>
+    <li><a href="#watch">Watch live</a></li>
+    <li><a href="#alerts">Motion and sound alerts</a></li>
+    <li><a href="#saving">Recordings and photos</a></li>
+    <li><a href="#settings">Change a camera’s settings</a></li>
+    <li><a href="#codes">Sharing and camera codes</a></li>
+    <li><a href="#appsettings">App settings</a></li>
+    <li><a href="#tips">Tips for the camera phone</a></li>
+    <li><a href="#privacy">Privacy and security</a></li>
+    <li><a href="#troubleshooting">Troubleshooting</a></li>
+    <li><a href="#updating">Updating Ladon</a></li>
+    <li><a href="#coming">Coming soon</a></li>
+  </ol>
+</nav>
+
+<main class="doc">
+
+<section id="start">
+  <h2>Before you start</h2>
+  <p>Ladon uses two kinds of phone. The same app does both jobs; you choose the job when you open it.</p>
+  <div class="flow">
+    <div><b>Camera phone</b>A spare Android phone that stays at home and watches a room.</div>
+    <div><b>Viewer phone</b>Your everyday phone. You use it to watch, listen, talk and get alerts.</div>
+  </div>
+  <p>You will need:</p>
+  <ul>
+    <li>Two Android phones running Android 7.0 or newer.</li>
+    <li>An internet connection on both, through Wi‑Fi or mobile data. They don’t need to be on the same network.</li>
+    <li>A charger for the camera phone. Streaming video uses a lot of battery.</li>
+  </ul>
+  <p>You can have several camera phones and watch all of them from one viewer phone. Only have one phone for now? You can still try Ladon with the built-in <a href="#test">test camera</a>.</p>
+</section>
+
+<section id="install">
+  <h2>Install Ladon</h2>
+  <p>Ladon isn’t in the Google Play Store yet, so you download the app file from the Ladon website and install it yourself. Do this on both phones.</p>
+  <ol>
+    <li>On the phone, open the Ladon website and tap <span class="k">Download Ladon for Android</span>.</li>
+    <li>When the download finishes, tap the notification or open the file from your Downloads.</li>
+    <li>If Android says your browser isn’t allowed to install apps, tap <span class="k">Settings</span>, turn on <span class="k">Allow from this source</span>, then press back.</li>
+    <li>Tap <span class="k">Install</span>.</li>
+    <li>If Google Play Protect warns that the app is unrecognised, tap <span class="k">More details</span> and then <span class="k">Install anyway</span>. This warning appears for any app that doesn’t come from the Play Store.</li>
+    <li>Tap <span class="k">Open</span>. You will see the Ladon dragon and two buttons.</li>
+  </ol>
+  <div class="note">The exact wording of these screens differs between phone makers. Samsung, for example, may say “Install unknown apps” instead of “Allow from this source”.</div>
+</section>
+
+<section id="camera">
+  <h2>Set up a camera</h2>
+  <p>Do this on the spare phone.</p>
+  <ol>
+    <li>Open Ladon and tap <span class="k">Use this phone as a camera</span>.</li>
+    <li>Allow access to the <b>camera</b> and <b>microphone</b> when asked. Ladon can’t work without them.</li>
+    <li>Type a <b>camera name</b>, such as “Front door” or “Living room”.</li>
+    <li>Note the <b>camera code</b>. It looks like <span class="k">ABCD-EFGH-JKLM</span>. Tap <span class="k">Share code</span> to send it to your own phone by text or email, or just copy it down.</li>
+    <li>Stand the phone where you want to watch and plug it in.</li>
+  </ol>
+  <p>The badge at the top of the preview shows whether the camera is online and how many people are watching.</p>
+
+  <h3>The screen goes black, and that’s normal</h3>
+  <p>About 10 seconds after the camera starts, the screen goes black to save power and keep the room dark. <b>The camera keeps watching and streaming while the screen is black.</b> If you wake it, it goes black again after 30 seconds without a touch.</p>
+  <p>To wake the screen, either:</p>
+  <ul>
+    <li><b>tap the screen three times</b> quickly, or</li>
+    <li><b>press Volume Up and Volume Down together</b>.</li>
+  </ul>
+  <p>Don’t press the power button. That turns the camera off.</p>
+
+  <h3>Camera screen controls</h3>
+  <div class="tbl"><table>
+    <tr><th>Control</th><th>What it does</th></tr>
+    <tr><td>Share code</td><td>Sends the camera code to another app so you can get it onto your phone.</td></tr>
+    <tr><td>New code</td><td>Makes a new code and disconnects everyone using the old one.</td></tr>
+    <tr><td>Flip camera</td><td>Switches between the front and back camera.</td></tr>
+    <tr><td>Screen off now</td><td>Blacks out the screen straight away.</td></tr>
+    <tr><td>Turn the screen off automatically</td><td>On by default. Untick it to keep the screen lit.</td></tr>
+    <tr><td>Motion alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
+    <tr><td>Sound alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
+    <tr><td>Stop camera</td><td>Turns the camera off and returns to the start screen.</td></tr>
+  </table></div>
+  <p>If the camera phone restarts the app, Ladon opens straight back into camera mode. You can change most of these settings later from your own phone, too (see <a href="#settings">Change a camera’s settings</a>).</p>
+</section>
+
+<section id="add">
+  <h2>Add a camera to your phone</h2>
+  <ol>
+    <li>On your own phone, open Ladon and tap <span class="k">Watch my cameras</span>.</li>
+    <li>Tap <span class="k">+ Add a camera</span>.</li>
+    <li>Type a name for it and the camera code from the camera phone. Capitals and dashes don’t matter.</li>
+    <li>Tap <span class="k">Add camera</span>. It appears in <b>My cameras</b>.</li>
+  </ol>
+  <p>Your list of cameras is saved on your phone, so next time you just open Ladon, tap <span class="k">Watch my cameras</span> and pick one.</p>
+
+  <h3 id="test">Try it with the test camera</h3>
+  <p>In the Add a camera box, tap <span class="k">Add a test camera</span>. This adds a pretend camera that shows a drawn room with a clock, sends a pretend motion alert now and then, and lets you try every button. It works without a second phone and even without internet. You can also add it by typing the code <span class="k">TEST-TEST-TEST</span>. Remove it from its settings when you’re done.</p>
+</section>
+
+<section id="list">
+  <h2>Your camera list</h2>
+  <p><b>My cameras</b> shows a card for each camera with a recent picture from it. The dot and label in the corner show whether it’s <b>Online</b>, with its battery level, or <b>offline</b>. Tap <span class="k">Try again</span> on an offline camera to check it again, or the refresh button at the top to check them all.</p>
+  <p>Each card has three buttons:</p>
+  <div class="tbl"><table>
+    <tr><th>Button</th><th>What it does</th></tr>
+    <tr><td>Live</td><td>Opens the live view.</td></tr>
+    <tr><td>Events</td><td>Opens the camera and shows its recent motion and sound events.</td></tr>
+    <tr><td>Snapshot</td><td>Opens the camera and saves a photo straight away.</td></tr>
+  </table></div>
+  <p>The gear on a card opens that camera’s settings.</p>
+</section>
+
+<section id="watch">
+  <h2>Watch live</h2>
+  <p>When you open a camera, Ladon connects and shows live video. The top shows the camera’s name, its battery level (with ⚡ when charging) and which lens it’s using. Sound starts off; tap <span class="k">Sound</span> to hear the room.</p>
+  <p>The buttons fade away after a few seconds so you can see the whole picture. <b>Tap the video to bring them back.</b> Tap the full-screen button at the top right to fill the screen; press back to leave full screen.</p>
+  <div class="tbl"><table>
+    <tr><th>Button</th><th>What it does</th></tr>
+    <tr><td>Sound</td><td>Turns the camera’s sound on or off on your phone.</td></tr>
+    <tr><td>Talk</td><td>Tap once to start talking. Your voice plays out of the camera phone’s speaker. Tap again to stop. The camera’s sound is muted on your phone while you talk, to stop echo.</td></tr>
+    <tr><td>Record</td><td>Records the live view, with sound, to your phone. Tap again to stop and save.</td></tr>
+    <tr><td>Photo</td><td>Saves a still picture of the live view to your phone.</td></tr>
+    <tr><td>Siren</td><td>Plays a loud siren on the camera phone. Ladon asks you to confirm first. It stops on its own after 30 seconds, or tap again to stop it.</td></tr>
+    <tr><td>Light</td><td>Turns the camera phone’s flashlight on or off, if it has one.</td></tr>
+    <tr><td>Flip</td><td>Switches the camera phone between its front and back camera.</td></tr>
+    <tr><td>Events</td><td>Shows the last 30 motion and sound events, with a snapshot of each.</td></tr>
+  </table></div>
+  <p>If you’re watching a camera someone shared with you, you only see the buttons they allowed.</p>
+  <p>If the connection drops, Ladon shows “Reconnecting…” and keeps trying on its own. You don’t need to do anything.</p>
+</section>
+
+<section id="alerts">
+  <h2>Motion and sound alerts</h2>
+  <p>The camera phone checks the picture for movement and listens for loud noises.</p>
+  <ul>
+    <li><b>Motion</b> means part of the picture changed. Ladon ignores the whole picture changing at once, such as a light being switched on.</li>
+    <li><b>Sound</b> means a noise much louder than the room’s normal level. Ladon gets used to steady background noise like a fan.</li>
+    <li>After an alert, Ladon waits 10 seconds before alerting again, so you don’t get a flood.</li>
+  </ul>
+  <p>When something happens, any phone that is watching that camera vibrates and shows the alert. Tap <span class="k">Events</span> to see recent alerts with a snapshot of each. You can turn the vibration off in <a href="#appsettings">Settings</a>.</p>
+  <h3>Choosing a sensitivity</h3>
+  <p>Start on <b>Medium</b>. If you get alerts for things that don’t matter, like curtains moving or a pet, try <b>Low</b>. If it misses things, try <b>High</b>.</p>
+  <div class="note warn"><b>Important:</b> today, alerts only reach your phone while you have that camera open in Ladon. Alerts to a locked phone in your pocket are coming in a future update. The event list keeps the last 30 events until the camera app is restarted.</div>
+</section>
+
+<section id="saving">
+  <h2>Recordings and photos</h2>
+  <p>Recordings and photos are saved on the phone you are watching from, not on the camera phone and not online.</p>
+  <ul>
+    <li>Videos go to <b>Movies/Ladon</b>.</li>
+    <li>Photos go to <b>Pictures/Ladon</b>.</li>
+  </ul>
+  <p>Both show up in your phone’s gallery app. Files are named after the camera and the date and time.</p>
+</section>
+
+<section id="settings">
+  <h2>Change a camera’s settings</h2>
+  <p>You can change a camera from your own phone without touching it. Tap the gear on its card in My cameras, or the gear at the top of the live view.</p>
+  <p><b>On this phone:</b> the name the camera has in your list, and its code.</p>
+  <p><b>On the camera</b> (the camera must be online):</p>
+  <ul>
+    <li>Camera name</li>
+    <li>Motion alerts and sound alerts sensitivity</li>
+    <li>Video quality: Low (saves data), Medium (720p) or High (1080p)</li>
+    <li>Lens: back or front camera</li>
+    <li>Whether the camera’s screen turns off automatically</li>
+  </ul>
+  <p>Tap <span class="k">Save</span> when you’re done. <span class="k">Remove camera</span> takes it off your list; the camera phone keeps running.</p>
+</section>
+
+<section id="codes">
+  <h2>Sharing and camera codes</h2>
+  <p>The camera code is the key to your camera. <b>Anyone who has the main code can watch, change settings and share the camera.</b> Keep it to yourself, like a password.</p>
+
+  <h3>Share a camera with family or friends</h3>
+  <p>To let someone else watch, give them a <b>guest code</b> instead of your main code. Each guest gets their own code, so you can control and remove them one by one.</p>
+  <ol>
+    <li>Open the camera’s settings and tap <span class="k">Share this camera with someone</span>.</li>
+    <li>Type their name, for example “Mum”.</li>
+    <li>Choose what they can do. Live view is always included. Tap <span class="k">View only</span> or <span class="k">Everything</span>, or pick from the list: hear sound, talk through the camera, record video, save photos, sound the siren, turn on the light, switch front/back camera and see motion events.</li>
+    <li>Tap <span class="k">Create guest code</span>, then <span class="k">Send them the code</span>.</li>
+  </ol>
+  <p>They install Ladon and add the guest code like any camera. Guests can never change the camera’s settings or share it further. Your guests are listed under <b>Shared with</b> in the camera’s settings, where you can change what each one can do or remove them at any time.</p>
+
+  <h3>If your main code gets out</h3>
+  <p>Tap <span class="k">New code</span> on the camera phone. Everyone using the old code is disconnected. Add the camera again on your own phone with the new code.</p>
+</section>
+
+<section id="appsettings">
+  <h2>App settings</h2>
+  <p>Tap the gear on the start screen or in My cameras.</p>
+  <ul>
+    <li><b>Name shown to cameras:</b> how your phone appears to the cameras you watch.</li>
+    <li><b>Vibrate on motion and sound alerts:</b> on or off.</li>
+    <li><b>Use this phone as a camera</b> or <b>Go to the start screen:</b> switch what this phone is doing.</li>
+    <li><b>Remove all cameras from this phone:</b> clears your camera list.</li>
+    <li><b>About:</b> the version of Ladon you have, privacy information and credits.</li>
+  </ul>
+</section>
+
+<section id="tips">
+  <h2>Tips for the camera phone</h2>
+  <ul>
+    <li><b>Keep it charging.</b> Use a charger and cable long enough to reach where the phone stands.</li>
+    <li><b>Keep Ladon open.</b> The camera only works while Ladon is open. A black screen is fine, but don’t switch to another app or press the power button.</li>
+    <li><b>Stand it securely.</b> A cheap phone stand, or a stack of books, works. Point the back camera at the area you care about; it is usually sharper than the front one.</li>
+    <li><b>Check the Wi‑Fi.</b> A strong signal gives smoother video. If the picture is choppy, set Video quality to Low.</li>
+    <li><b>Turn off battery saving</b> for Ladon if your phone has it, so Android doesn’t close the app.</li>
+    <li><b>Mute other sounds</b> on the camera phone so notifications don’t go off in the room.</li>
+  </ul>
+</section>
+
+<section id="privacy">
+  <h2>Privacy and security</h2>
+  <p>Ladon has no accounts, and Ghosted Technologies does not store your video, audio, recordings or photos.</p>
+  <h3>How your video travels</h3>
+  <div class="flow">
+    <div><b>1. Finding each other</b>Both phones contact a free public connection service (PeerJS) so they can find each other using the camera code.</div>
+    <div><b>2. Connecting</b>Video and sound then go directly between the two phones over an encrypted link.</div>
+    <div><b>3. If a direct link fails</b>Some networks block direct links. The encrypted video is then passed through a public relay server, which can’t read it.</div>
+  </div>
+  <ul>
+    <li>Live video and sound are always encrypted in transit.</li>
+    <li>Recordings and photos are only saved on your own phone.</li>
+    <li>Your camera code and guest codes are what protect your camera. Keep them private, remove guests you no longer want, and use <span class="k">New code</span> if your main code gets out.</li>
+    <li>Ladon asks for the camera and microphone (to stream), and storage on older Android versions (to save recordings).</li>
+  </ul>
+  <p>Please respect the privacy of others. Let people in your home know where cameras are, and check the laws where you live about recording audio and filming areas outside your property.</p>
+</section>
+
+<section id="troubleshooting">
+  <h2>Troubleshooting</h2>
+  <h3>“App not installed”</h3>
+  <p>You probably have an older Ladon test version on the phone. Uninstall it (press and hold the Ladon icon, then Uninstall) and install again.</p>
+  <h3>The camera screen went black</h3>
+  <p>That’s on purpose and the camera is still working. Tap the screen three times, or press both volume buttons together, to wake it.</p>
+  <h3>The camera says “No internet. Retrying…”</h3>
+  <p>The camera phone has lost its connection. Check its Wi‑Fi. Ladon reconnects by itself once the internet is back.</p>
+  <h3>My camera shows as offline, or is stuck on “Connecting…”</h3>
+  <ul>
+    <li>Make sure Ladon is open in camera mode on the camera phone.</li>
+    <li>Check the code matches the one on the camera phone. If someone tapped New code, you need to add the camera again. If it was a guest code, the owner may have removed it.</li>
+    <li>Try switching your phone between Wi‑Fi and mobile data, then tap Try again.</li>
+  </ul>
+  <h3>I can’t see the buttons</h3>
+  <p>They hide after a few seconds. Tap the video to show them.</p>
+  <h3>Black picture or no picture</h3>
+  <p>Ladon may not have camera permission. On the camera phone go to Settings › Apps › Ladon › Permissions and allow Camera and Microphone. Then reopen Ladon.</p>
+  <h3>I can’t hear anything</h3>
+  <p>Tap <span class="k">Sound</span>; sound starts off. Check your phone’s volume. If you are using Talk, the camera’s sound is muted until you stop talking. On a shared camera, the owner may not have allowed sound.</p>
+  <h3>The camera keeps stopping</h3>
+  <p>Android may be closing Ladon to save battery. Turn off battery optimisation for Ladon in Settings › Apps › Ladon › Battery, and keep the phone charging.</p>
+  <h3>Too many alerts</h3>
+  <p>Lower the motion or sound sensitivity, or point the camera away from windows, TVs and moving plants.</p>
+  <h3>The light or flip button does nothing</h3>
+  <p>Some phones don’t allow the flashlight while the camera is in use, or only have one camera.</p>
+</section>
+
+<section id="updating">
+  <h2>Updating Ladon</h2>
+  <p>Ladon doesn’t update through the Play Store. To update, download the latest version from the website and install it over the top, on each phone. You can see which version you have in Settings › About.</p>
+  <div class="note warn">While Ladon is in early testing, some updates need the old version uninstalled first. If you see “App not installed”, uninstall Ladon and install the new version. You will need to add your cameras again.</div>
+</section>
+
+<section id="coming">
+  <h2>Coming soon</h2>
+  <p>These features are planned. They aren’t in the app yet.</p>
+  <ul>
+    <li>Push notifications to your phone even when you aren’t watching</li>
+    <li>Alerts when a camera goes offline or its battery is low</li>
+    <li>Motion clips recorded by the camera, with a timeline to scroll back through</li>
+    <li>Person detection, activity zones, arming schedules, night mode and zoom</li>
+    <li>PIN and fingerprint lock, and accounts so your cameras appear on all your phones</li>
+    <li>An iPhone version</li>
+  </ul>
+  <p>Questions or problems? Email <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>.</p>
+</section>
+
+</main>
+</div>
+</div>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <div class="gt">GHOSTED TECHNOLOGIES</div>
+      <p style="margin-top:6px">Makers of Ladon.<br>© 2026 Ghosted Technologies. All rights reserved.</p>
+    </div>
+    <div>
+      <strong>Ladon</strong><br>
+      <a href="./">Home</a><br>
+      <a href="./#download">Download</a><br>
+      <a href="./#faq">FAQ</a>
+    </div>
+    <div>
+      <strong>Contact</strong><br>
+      <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
