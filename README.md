@@ -1,6 +1,6 @@
 # Ladon website
 
-Website and user manual for **Ladon**, the security camera app by Ghosted Technologies.
+Website and user manual for **Ladon**, the security camera app by ghosted.technologies.
 Plain HTML and CSS, served by GitHub Pages from the `main` branch.
 
 - `index.html` — home page
