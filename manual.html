@@ -65,7 +65,7 @@ td:first-child{white-space:nowrap;font-weight:600}
     <img src="ladon-mark.jpg" alt="Ladon dragon logo">
     <div>
       <h1>User manual</h1>
-      <p class="muted" style="margin-top:8px">Ladon version 0.1.6 for Android · ghosted.technologies · Updated December 2026</p>
+      <p class="muted" style="margin-top:8px">Ladon version 0.2.21 for Android · ghosted.technologies · Updated December 2026</p>
     </div>
   </div>
 </section>
@@ -81,11 +81,16 @@ td:first-child{white-space:nowrap;font-weight:600}
     <li><a href="#add">Add a camera to your phone</a></li>
     <li><a href="#list">Your camera list</a></li>
     <li><a href="#watch">Watch live</a></li>
-    <li><a href="#alerts">Motion and sound alerts</a></li>
+    <li><a href="#alerts">Alerts</a></li>
+    <li><a href="#person">Person detection</a></li>
+    <li><a href="#timeline">Clips and the timeline</a></li>
+    <li><a href="#arming">Arm, disarm and schedules</a></li>
+    <li><a href="#zones">Activity zones</a></li>
     <li><a href="#saving">Recordings and photos</a></li>
     <li><a href="#settings">Change a camera’s settings</a></li>
     <li><a href="#codes">Sharing and camera codes</a></li>
     <li><a href="#appsettings">App settings</a></li>
+    <li><a href="#lock">Lock Ladon with a PIN</a></li>
     <li><a href="#tips">Tips for the camera phone</a></li>
     <li><a href="#privacy">Privacy and security</a></li>
     <li><a href="#troubleshooting">Troubleshooting</a></li>
@@ -145,7 +150,10 @@ td:first-child{white-space:nowrap;font-weight:600}
     <li><b>tap the screen three times</b> quickly, or</li>
     <li><b>press Volume Up and Volume Down together</b>.</li>
   </ul>
-  <p>Don’t press the power button. That turns the camera off.</p>
+  <p>If you’ve set a <a href="#lock">PIN</a>, you need it to wake the screen.</p>
+  <p>The camera also keeps running if you press the power button or switch to another app, as long as you have tapped <span class="k">Allow</span> next to “Battery saver exception”. A small notification shows that the Ladon camera is on.</p>
+  <h3>Starting again after a restart</h3>
+  <p>Tick <b>Start the camera again after this phone restarts</b>. For Ladon to reopen fully by itself, Android needs “Display over other apps” turned on for Ladon; Ladon shows an <span class="k">Open setting</span> button for this. Without it, you get a notification after the restart that you tap to start the camera.</p>
 
   <h3>Camera screen controls</h3>
   <div class="tbl"><table>
@@ -157,9 +165,12 @@ td:first-child{white-space:nowrap;font-weight:600}
     <tr><td>Turn the screen off automatically</td><td>On by default. Untick it to keep the screen lit.</td></tr>
     <tr><td>Motion alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
     <tr><td>Sound alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
+    <tr><td>Person detection</td><td>Off alerts on any motion. On only alerts when a person is seen.</td></tr>
+    <tr><td>Battery saver exception</td><td>Tap <b>Allow</b> so Android lets the camera keep running in the background.</td></tr>
+    <tr><td>Start the camera again after this phone restarts</td><td>Tick this so the camera comes back on its own after a power cut or update.</td></tr>
     <tr><td>Stop camera</td><td>Turns the camera off and returns to the start screen.</td></tr>
   </table></div>
-  <p>If the camera phone restarts the app, Ladon opens straight back into camera mode. You can change most of these settings later from your own phone, too (see <a href="#settings">Change a camera’s settings</a>).</p>
+  <p>You can change most of these settings later from your own phone, too (see <a href="#settings">Change a camera’s settings</a>).</p>
 </section>
 
 <section id="add">
@@ -193,6 +204,7 @@ td:first-child{white-space:nowrap;font-weight:600}
   <h2>Watch live</h2>
   <p>When you open a camera, Ladon connects and shows live video. The top shows the camera’s name, its battery level (with ⚡ when charging) and which lens it’s using. Sound starts off; tap <span class="k">Sound</span> to hear the room.</p>
   <p>The buttons fade away after a few seconds so you can see the whole picture. <b>Tap the video to bring them back.</b> Tap the full-screen button at the top right to fill the screen; press back to leave full screen.</p>
+  <p><b>Zoom:</b> pinch the picture with two fingers to zoom in, and drag to move around. The zoom level shows in the corner.</p>
   <div class="tbl"><table>
     <tr><th>Button</th><th>What it does</th></tr>
     <tr><td>Sound</td><td>Turns the camera’s sound on or off on your phone.</td></tr>
@@ -202,34 +214,94 @@ td:first-child{white-space:nowrap;font-weight:600}
     <tr><td>Siren</td><td>Plays a loud siren on the camera phone. Ladon asks you to confirm first. It stops on its own after 30 seconds, or tap again to stop it.</td></tr>
     <tr><td>Light</td><td>Turns the camera phone’s flashlight on or off, if it has one.</td></tr>
     <tr><td>Flip</td><td>Switches the camera phone between its front and back camera.</td></tr>
-    <tr><td>Events</td><td>Shows the last 30 motion and sound events, with a snapshot of each.</td></tr>
+    <tr><td>Night</td><td>Brightens a dark picture on your screen so you can see more. It doesn’t change what the camera records.</td></tr>
+    <tr><td>Armed</td><td>Switches the camera between armed and disarmed. See <a href="#arming">Arm, disarm and schedules</a>.</td></tr>
+    <tr><td>Events</td><td>Opens the <a href="#timeline">timeline</a> of what the camera has seen and heard.</td></tr>
   </table></div>
   <p>If you’re watching a camera someone shared with you, you only see the buttons they allowed.</p>
   <p>If the connection drops, Ladon shows “Reconnecting…” and keeps trying on its own. You don’t need to do anything.</p>
 </section>
 
 <section id="alerts">
-  <h2>Motion and sound alerts</h2>
-  <p>The camera phone checks the picture for movement and listens for loud noises.</p>
-  <ul>
-    <li><b>Motion</b> means part of the picture changed. Ladon ignores the whole picture changing at once, such as a light being switched on.</li>
-    <li><b>Sound</b> means a noise much louder than the room’s normal level. Ladon gets used to steady background noise like a fan.</li>
-    <li>After an alert, Ladon waits 10 seconds before alerting again, so you don’t get a flood.</li>
-  </ul>
-  <p>When something happens, any phone that is watching that camera vibrates and shows the alert. Tap <span class="k">Events</span> to see recent alerts with a snapshot of each. You can turn the vibration off in <a href="#appsettings">Settings</a>.</p>
+  <h2>Alerts</h2>
+  <p>Ladon sends a notification to your phone when something happens, even when Ladon is closed and your phone is locked.</p>
+  <div class="tbl"><table>
+    <tr><th>Alert</th><th>When it’s sent</th></tr>
+    <tr><td>Motion</td><td>Part of the picture changed. Ladon ignores the whole picture changing at once, such as a light being switched on.</td></tr>
+    <tr><td>Person seen</td><td>The camera recognised a person (when person detection is on).</td></tr>
+    <tr><td>Loud sound</td><td>A noise much louder than the room’s normal level. Ladon gets used to steady background noise like a fan.</td></tr>
+    <tr><td>Battery low</td><td>The camera phone is down to 15% and not charging.</td></tr>
+    <tr><td>Camera offline</td><td>Your phone can’t reach the camera, or it hasn’t checked in for 15 minutes.</td></tr>
+    <tr><td>Back online</td><td>An offline camera is running again.</td></tr>
+    <tr><td>Turned off</td><td>Someone stopped the camera on the camera phone.</td></tr>
+  </table></div>
+  <p>Motion, person and sound alerts are only sent while the camera is <a href="#arming">armed</a>. After an alert, Ladon waits 10 seconds before sending another, so you don’t get a flood. Tap an alert to open that camera.</p>
+  <h3>Turning alerts on</h3>
+  <p>Do this once on each phone you watch from:</p>
+  <ol>
+    <li>Open Ladon and tap <span class="k">Watch my cameras</span>.</li>
+    <li>When Android asks, <b>allow notifications</b> for Ladon.</li>
+    <li>Open <b>Settings</b> (the gear) and, next to “allow Ladon to skip battery saving”, tap <span class="k">Allow</span>. This keeps alerts coming with the screen off.</li>
+    <li>Make sure <b>Send alerts to this phone</b> is ticked.</li>
+  </ol>
+  <p>Each camera phone needs the latest Ladon too. After updating, stop the camera and start it again.</p>
   <h3>Choosing a sensitivity</h3>
-  <p>Start on <b>Medium</b>. If you get alerts for things that don’t matter, like curtains moving or a pet, try <b>Low</b>. If it misses things, try <b>High</b>.</p>
-  <div class="note warn"><b>Important:</b> today, alerts only reach your phone while you have that camera open in Ladon. Alerts to a locked phone in your pocket are coming in a future update. The event list keeps the last 30 events until the camera app is restarted.</div>
+  <p>Start on <b>Medium</b>. If you get alerts for things that don’t matter, like curtains moving or a pet, try <b>Low</b>, turn on <b>person detection</b>, or set <a href="#zones">activity zones</a>. If it misses things, try <b>High</b>.</p>
+</section>
+
+<section id="person">
+  <h2>Person detection</h2>
+  <p>With person detection on, the camera checks each movement and only alerts you when it sees a person. Everything else, such as a pet, shadows or a car’s headlights, is ignored. Those alerts say “Person seen” and show under <b>People</b> in the timeline.</p>
+  <p>Turn it on from the camera screen, or remotely in the camera’s settings: <b>Person detection › On</b>.</p>
+  <p>The check happens on the camera phone itself. No pictures are sent anywhere to be checked. Older or slower phones may take a moment longer to decide.</p>
+</section>
+
+<section id="timeline">
+  <h2>Clips and the timeline</h2>
+  <p>When the camera is armed and something happens, it saves a short video clip on the camera phone, about 20 seconds long and up to a minute while the action continues. It also saves a snapshot of every event.</p>
+  <p>To see them, tap <span class="k">Events</span> in the live view or on the camera’s card. The <b>Timeline</b> lists everything newest first. Use the buttons at the top to show <b>All</b>, <b>People</b>, <b>Motion</b>, <b>Sound</b> or only <b>Video</b>.</p>
+  <p>Tap an event to play its clip. From there you can tap <span class="k">Save to this phone</span> to keep a copy, or <span class="k">Delete from camera</span>.</p>
+  <p>Choose how much space clips may use in the camera’s settings, under <b>Video clips saved on the camera</b>: Off (photos only), 100 MB, 300 MB, 1 GB or 3 GB. When it fills up, the oldest clips are removed to make room.</p>
+</section>
+
+<section id="arming">
+  <h2>Arm, disarm and schedules</h2>
+  <p>Arming decides whether the camera sends motion, person and sound alerts and saves clips. You can still watch live at any time.</p>
+  <ul>
+    <li><b>Armed:</b> always on.</li>
+    <li><b>Disarmed:</b> live view only. Handy when you’re at home.</li>
+    <li><b>Use a schedule:</b> armed only at the times you choose.</li>
+  </ul>
+  <p>Tap <span class="k">Armed</span> in the live view to switch quickly, or open the camera’s settings and choose under <b>Alerts and clips</b>. The camera screen shows a badge saying whether it’s armed.</p>
+  <h3>Setting a schedule</h3>
+  <ol>
+    <li>In the camera’s settings, set <b>Alerts and clips</b> to <b>Use a schedule</b>.</li>
+    <li>Tap <span class="k">Add armed times</span>.</li>
+    <li>Tap the days you want, and set the start and end times. Times can run past midnight, such as 10 pm to 7 am.</li>
+    <li>Add more armed times if you need them, then tap <span class="k">Save</span>.</li>
+  </ol>
+  <p>Battery, offline and back-online alerts are always sent, armed or not.</p>
+</section>
+
+<section id="zones">
+  <h2>Activity zones</h2>
+  <p>Activity zones tell the camera which parts of the picture to watch for motion. Use them to ignore a busy road, a window, a TV or a tree that moves in the wind.</p>
+  <ol>
+    <li>Open the camera’s settings and, next to <b>Activity zones</b>, tap <span class="k">Choose areas</span>.</li>
+    <li>Tap or drag over the squares on the picture. <b>Pink areas are watched</b>; dark areas are ignored.</li>
+    <li>Use <span class="k">Watch everything</span> to start again, or <span class="k">Clear</span> to switch every square off.</li>
+    <li>Tap <span class="k">Done</span>, then <span class="k">Save</span>.</li>
+  </ol>
 </section>
 
 <section id="saving">
   <h2>Recordings and photos</h2>
-  <p>Recordings and photos are saved on the phone you are watching from, not on the camera phone and not online.</p>
+  <p>Videos and photos you save while watching go onto the phone you are watching from, not online:</p>
   <ul>
     <li>Videos go to <b>Movies/Ladon</b>.</li>
     <li>Photos go to <b>Pictures/Ladon</b>.</li>
   </ul>
-  <p>Both show up in your phone’s gallery app. Files are named after the camera and the date and time.</p>
+  <p>Both show up in your phone’s gallery app. Files are named after the camera and the date and time. Motion clips are different: they stay on the camera phone until you save them (see <a href="#timeline">Clips and the timeline</a>).</p>
 </section>
 
 <section id="settings">
@@ -243,6 +315,10 @@ td:first-child{white-space:nowrap;font-weight:600}
     <li>Video quality: Low (saves data), Medium (720p) or High (1080p)</li>
     <li>Lens: back or front camera</li>
     <li>Whether the camera’s screen turns off automatically</li>
+    <li>Alerts and clips: armed, disarmed or a schedule (see <a href="#arming">Arm, disarm and schedules</a>)</li>
+    <li>Activity zones (see <a href="#zones">Activity zones</a>)</li>
+    <li>Person detection on or off</li>
+    <li>How much space video clips may use on the camera</li>
   </ul>
   <p>Tap <span class="k">Save</span> when you’re done. <span class="k">Remove camera</span> takes it off your list; the camera phone keeps running.</p>
 </section>
@@ -271,20 +347,35 @@ td:first-child{white-space:nowrap;font-weight:600}
   <ul>
     <li><b>Name shown to cameras:</b> how your phone appears to the cameras you watch.</li>
     <li><b>Vibrate on motion and sound alerts:</b> on or off.</li>
+    <li><b>Send alerts to this phone:</b> untick to stop notifications on this phone.</li>
+    <li><b>Allow</b> (battery saving): lets alerts keep coming with the screen off.</li>
+    <li><b>Lock Ladon with a PIN:</b> see <a href="#lock">Lock Ladon</a>.</li>
     <li><b>Use this phone as a camera</b> or <b>Go to the start screen:</b> switch what this phone is doing.</li>
     <li><b>Remove all cameras from this phone:</b> clears your camera list.</li>
     <li><b>About:</b> the version of Ladon you have, privacy information and credits.</li>
   </ul>
 </section>
 
+<section id="lock">
+  <h2>Lock Ladon with a PIN</h2>
+  <p>A PIN stops anyone who picks up your phone from watching your cameras, and stops anyone at home from waking or switching off a camera phone.</p>
+  <ol>
+    <li>Open <b>Settings</b> and tick <b>Lock Ladon with a PIN</b>.</li>
+    <li>Type a PIN, then type it again to confirm.</li>
+    <li>If your phone has a fingerprint reader, you can also tick <b>Unlock with fingerprint too</b>.</li>
+  </ol>
+  <p>Ladon asks for the PIN when it opens, and again after it has been in the background for 30 seconds. On a camera phone, the PIN is needed to wake the black screen; the camera keeps recording while locked. Use <span class="k">Change PIN</span> in Settings to change it.</p>
+  <div class="note warn"><b>Forgot your PIN?</b> Tap <span class="k">Forgot PIN?</span> on the lock screen. This resets Ladon on that phone: it removes the PIN and all of Ladon’s settings there, including your camera list and, on a camera phone, its camera code. You then set the phone up again.</div>
+</section>
+
 <section id="tips">
   <h2>Tips for the camera phone</h2>
   <ul>
     <li><b>Keep it charging.</b> Use a charger and cable long enough to reach where the phone stands.</li>
-    <li><b>Keep Ladon open.</b> The camera only works while Ladon is open. A black screen is fine, but don’t switch to another app or press the power button.</li>
+    <li><b>Allow it to run in the background.</b> Tap <span class="k">Allow</span> next to “Battery saver exception” and tick “Start the camera again after this phone restarts”.</li>
     <li><b>Stand it securely.</b> A cheap phone stand, or a stack of books, works. Point the back camera at the area you care about; it is usually sharper than the front one.</li>
     <li><b>Check the Wi‑Fi.</b> A strong signal gives smoother video. If the picture is choppy, set Video quality to Low.</li>
-    <li><b>Turn off battery saving</b> for Ladon if your phone has it, so Android doesn’t close the app.</li>
+    <li><b>Use person detection</b> if the camera can see a pet or busy area, so you only hear about people.</li>
     <li><b>Mute other sounds</b> on the camera phone so notifications don’t go off in the room.</li>
   </ul>
 </section>
@@ -300,6 +391,9 @@ td:first-child{white-space:nowrap;font-weight:600}
   </div>
   <ul>
     <li>Live video and sound are always encrypted in transit.</li>
+    <li><b>Alerts</b> come straight from your cameras and, so they also arrive when Ladon is closed, through Cloudflare and Google Firebase. An alert contains only the camera’s name and what happened. The alert service never sees your camera codes.</li>
+    <li><b>Person detection</b> runs on the camera phone. Pictures are never sent away to be checked.</li>
+    <li><b>Motion clips</b> are stored on the camera phone, not online.</li>
     <li>Recordings and photos are only saved on your own phone.</li>
     <li>Your camera code and guest codes are what protect your camera. Keep them private, remove guests you no longer want, and use <span class="k">New code</span> if your main code gets out.</li>
     <li>Ladon is free and shows ads from Google AdMob. Google may use your phone’s advertising ID and basic device information to choose and measure ads. You can reset or delete your advertising ID in your phone’s Settings › Google › Ads (or Settings › Privacy › Ads).</li>
@@ -328,29 +422,35 @@ td:first-child{white-space:nowrap;font-weight:600}
   <p>Ladon may not have camera permission. On the camera phone go to Settings › Apps › Ladon › Permissions and allow Camera and Microphone. Then reopen Ladon.</p>
   <h3>I can’t hear anything</h3>
   <p>Tap <span class="k">Sound</span>; sound starts off. Check your phone’s volume. If you are using Talk, the camera’s sound is muted until you stop talking. On a shared camera, the owner may not have allowed sound.</p>
+  <h3>I’m not getting alerts</h3>
+  <ul>
+    <li>Check the camera is <b>armed</b>, or that its schedule covers the current time.</li>
+    <li>On your phone, open “Watch my cameras” once, make sure notifications are allowed for Ladon in Android settings, and that <b>Send alerts to this phone</b> is ticked in Ladon’s Settings.</li>
+    <li>Tap <span class="k">Allow</span> for battery saving in Ladon’s Settings.</li>
+    <li>Update the camera phone to the latest Ladon, then stop and start the camera.</li>
+  </ul>
   <h3>The camera keeps stopping</h3>
-  <p>Android may be closing Ladon to save battery. Turn off battery optimisation for Ladon in Settings › Apps › Ladon › Battery, and keep the phone charging.</p>
+  <p>Android may be closing Ladon to save battery. On the camera screen, tap <span class="k">Allow</span> next to “Battery saver exception”, and keep the phone charging. Some phones also have their own battery manager (Samsung’s “Sleeping apps”, for example); take Ladon off those lists.</p>
   <h3>Too many alerts</h3>
-  <p>Lower the motion or sound sensitivity, or point the camera away from windows, TVs and moving plants.</p>
+  <p>Turn on person detection, set activity zones, lower the motion or sound sensitivity, or disarm the camera while you’re home.</p>
   <h3>The light or flip button does nothing</h3>
   <p>Some phones don’t allow the flashlight while the camera is in use, or only have one camera.</p>
 </section>
 
 <section id="updating">
   <h2>Updating Ladon</h2>
-  <p>Ladon doesn’t update through the Play Store. To update, download the latest version from the website and install it over the top, on each phone. You can see which version you have in Settings › About.</p>
-  <div class="note warn">While Ladon is in early testing, some updates need the old version uninstalled first. If you see “App not installed”, uninstall Ladon and install the new version. You will need to add your cameras again.</div>
+  <p>Ladon doesn’t update through the Play Store. To update, download the latest version from the website and install it over the top, on each phone. Your cameras and settings stay. You can see which version you have in Settings › About.</p>
+  <p>After updating a camera phone, stop the camera and start it again.</p>
+  <div class="note warn">If you see “App not installed”, you have a very early test version of Ladon. Uninstall it, install the new version, and add your cameras again.</div>
 </section>
 
 <section id="coming">
   <h2>Coming soon</h2>
   <p>These features are planned. They aren’t in the app yet.</p>
   <ul>
-    <li>Push notifications to your phone even when you aren’t watching</li>
-    <li>Alerts when a camera goes offline or its battery is low</li>
-    <li>Motion clips recorded by the camera, with a timeline to scroll back through</li>
-    <li>Person detection, activity zones, arming schedules, night mode and zoom</li>
-    <li>PIN and fingerprint lock, and accounts so your cameras appear on all your phones</li>
+    <li>Accounts, so your cameras appear on all your phones after one sign-in</li>
+    <li>Family sharing linked to accounts</li>
+    <li>End-to-end encryption of clips and connections</li>
     <li>An iPhone version</li>
   </ul>
   <p>Questions or problems? Email <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>.</p>
