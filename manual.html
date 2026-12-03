@@ -4,62 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>Ladon User Manual</title>
+<title>User Manual - Ladon</title>
 <meta name="description" content="How to install and use Ladon, the security camera app from ghosted.technologies.">
+<link rel="canonical" href="https://petedjenkinsauthor.github.io/ladon/manual.html">
+<meta property="og:title" content="User Manual - Ladon">
+<meta property="og:description" content="How to install and use Ladon, the security camera app from ghosted.technologies.">
+<meta property="og:image" content="https://petedjenkinsauthor.github.io/ladon/ladon-mark.jpg">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap">
-<link rel="stylesheet" href="site.css">
-<style>
-.mhead{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-.mhead img{width:96px;border-radius:12px}
-.mhead h1{font:700 clamp(32px,5vw,52px)/1.05 Orbitron,sans-serif;color:var(--pink);text-shadow:0 0 18px rgba(30,123,255,.7)}
-.layout{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:960px){.layout{grid-template-columns:240px minmax(0,1fr)}}
-.toc{font-size:15px}
-.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
-.toc li{counter-increment:t}
-.toc a{display:block;padding:6px 0 6px 12px;border-left:2px solid #22142f;color:var(--muted);text-decoration:none}
-.toc a::before{content:counter(t) ". ";color:#6f5a80}
-.toc a:hover{color:var(--ink);border-color:var(--pink)}
-@media(min-width:960px){.toc{position:sticky;top:76px;align-self:start}}
-@media(max-width:959px){.toc{background:var(--card);border:1px solid #2a1840;border-radius:16px;padding:16px}.toc ol{columns:2;column-gap:20px}}
-@media(max-width:520px){.toc ol{columns:1}}
-.doc{max-width:760px}
-.doc section{padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid #1f1230;scroll-margin-top:80px}
-.doc section:last-child{border-bottom:0}
-.doc h2{font-size:clamp(24px,3vw,32px)}
-.doc h3{margin-top:22px}
-.doc p,.doc li{color:#e0d2ea}
-.doc ol,.doc ul{padding-left:22px}
-.doc li{margin-bottom:8px}
-.k{display:inline-block;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:0 8px;font-weight:600;color:var(--ink);white-space:nowrap}
-.tbl{overflow-x:auto;margin:12px 0}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #22142f;vertical-align:top}
-th{color:var(--muted);font-weight:600}
-td:first-child{white-space:nowrap;font-weight:600}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:16px 0}
-.flow div{background:var(--card);border:1px solid #2a1840;border-radius:12px;padding:12px;font-size:14px;color:var(--muted)}
-.flow b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
-@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}td:first-child{white-space:normal}}
-</style>
+<link rel="stylesheet" href="site.css?v=3">
+<script src="site.js?v=3" defer></script>
 </head>
 <body>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="favicon.png" alt=""><b>LADON</b></a>
-    <nav>
-      <a href="./#how">How it works</a>
-      <a href="./#features">Features</a>
-      <a href="./#download">Download</a>
-      <a href="manual.html" aria-current="page">User manual</a>
-      <a href="./#faq">FAQ</a>
-    </nav>
-  </div>
-</header>
-
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="favicon.png" alt="Ladon logo" width="34" height="34"><b>LADON</b></a><nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="donate.html" class="don">Donate</a><a href="downloads.html" class="dl">Downloads</a><a href="manual.html" aria-current="page">Manual</a><a href="about.html">About Us</a><a href="support.html">Support</a></nav></div></header>
+<main>
 <section class="band" style="padding-bottom:24px">
   <div class="wrap mhead">
     <img src="ladon-mark.jpg" alt="Ladon dragon logo">
@@ -69,7 +29,6 @@ td:first-child{white-space:nowrap;font-weight:600}
     </div>
   </div>
 </section>
-
 <div class="band" style="padding-top:8px">
 <div class="wrap layout">
 
@@ -459,25 +418,15 @@ td:first-child{white-space:nowrap;font-weight:600}
 </main>
 </div>
 </div>
-
-<footer class="band">
-  <div class="wrap">
-    <div>
-      <div class="gt">ghosted.technologies</div>
-      <p style="margin-top:6px">Makers of Ladon.<br>© 2026 ghosted.technologies. All rights reserved.</p>
-    </div>
-    <div>
-      <strong>Ladon</strong><br>
-      <a href="./">Home</a><br>
-      <a href="./#download">Download</a><br>
-      <a href="./#faq">FAQ</a>
-    </div>
-    <div>
-      <strong>Contact</strong><br>
-      <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>
-    </div>
+</main>
+<footer class="site band">
+  <div class="wrap fwrap">
+    <div class="fcol fbrand"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="30" height="30"><b>LADON</b></a><p>Turn a spare Android phone into a home security camera. Free, with no account.</p></div>
+    <div class="fcol"><h4>Product</h4><a href="index.html">Home</a><a href="downloads.html">Downloads</a><a href="features.html">Features</a><a href="manual.html">Manual</a></div>
+    <div class="fcol"><h4>Help</h4><a href="about.html">About Us</a><a href="support.html">Support</a><a href="donate.html">Donate</a><a href="mailto:ghosted.technologies@proton.me">Email us</a><a href="sitemap.xml">Sitemap</a></div>
+    <div class="fcol"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
   </div>
+  <div class="wrap fbottom"><span class="gt">ghosted.technologies</span> &copy; 2026 ghosted.technologies. All rights reserved.</div>
 </footer>
-
 </body>
 </html>

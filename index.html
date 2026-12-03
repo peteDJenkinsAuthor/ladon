@@ -4,64 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
-<title>Ladon by ghosted.technologies</title>
-<meta name="description" content="Ladon turns a spare Android phone into a home security camera you can watch live from anywhere. Made by ghosted.technologies.">
+<title>Ladon: turn a spare phone into a security camera</title>
+<meta name="description" content="Ladon turns a spare Android phone into a home security camera you can watch live from anywhere, with alerts, person detection and clips. Free, no account. By ghosted.technologies.">
+<link rel="canonical" href="https://petedjenkinsauthor.github.io/ladon/">
+<meta property="og:title" content="Ladon: turn a spare phone into a security camera">
+<meta property="og:description" content="Ladon turns a spare Android phone into a home security camera you can watch live from anywhere, with alerts, person detection and clips. Free, no account. By ghosted.technologies.">
+<meta property="og:image" content="https://petedjenkinsauthor.github.io/ladon/ladon-mark.jpg">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap">
-<link rel="stylesheet" href="site.css">
-<style>
-.hero{display:grid;gap:32px;align-items:center;grid-template-columns:minmax(0,1fr)}
-.hero .kicker{font-weight:600;color:#9cc4ff}
-@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
-.duo{position:relative;height:clamp(420px,52vw,560px)}
-.duo svg.link{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.phone{position:absolute;border-radius:34px;background:#0b0710;border:2px solid #3a2250;box-shadow:0 0 0 6px #120a1a,0 0 40px rgba(139,47,217,.35);overflow:hidden}
-.phone.view{right:2%;top:0;width:min(46%,250px);aspect-ratio:400/820}
-.phone.view img{width:100%;height:100%;object-fit:cover}
-.phone.cam{left:2%;bottom:6%;width:min(36%,190px);aspect-ratio:9/17;transform:rotate(-6deg);background:#000}
-.phone.cam svg{width:100%;height:100%;display:block}
-.cap{position:absolute;font-size:13px;color:var(--muted);text-align:center;width:min(40%,210px)}
-.cap.c1{left:0;bottom:-4px}
-.cap.c2{right:0;top:calc(min(46%,250px)*2.05 + 6px)}
-.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));counter-reset:s}
-.step{position:relative;padding:20px 20px 20px 70px;background:var(--card);border:1px solid #2a1840;border-radius:16px}
-.step::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:700 16px Orbitron,sans-serif;background:linear-gradient(135deg,var(--pink),var(--purple))}
-.step p{color:var(--muted);margin:0}
-.alt{background:linear-gradient(180deg,#07040b,#0e0716 60%,#07040b)}
-.split{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:860px){.split{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-ol.install{margin:0;padding-left:22px}
-ol.install li{margin-bottom:10px}
-.req{list-style:none;padding:0;margin:0}
-.req li{padding:10px 0;border-bottom:1px solid #22142f;display:flex;justify-content:space-between;gap:16px}
-.req li span:last-child{color:var(--muted);text-align:right}
-.road{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-.road .card h3{font-family:Orbitron,sans-serif;font-size:16px;color:#9cc4ff}
-.road ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
-details{border-bottom:1px solid #22142f;padding:14px 0}
-summary{cursor:pointer;font-weight:600;font-size:17px}
-details p{color:var(--muted);margin:10px 0 0}
-.cta{text-align:center}
-.cta img{width:120px;margin:0 auto 10px}
-.cta .btns{justify-content:center}
-</style>
+<link rel="stylesheet" href="site.css?v=3">
+<script src="site.js?v=3" defer></script>
 </head>
 <body>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="favicon.png" alt=""><b>LADON</b></a>
-    <nav>
-      <a href="#how">How it works</a>
-      <a href="#features">Features</a>
-      <a href="#download">Download</a>
-      <a href="manual.html">User manual</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-  </div>
-</header>
-
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="favicon.png" alt="Ladon logo" width="34" height="34"><b>LADON</b></a><nav><a href="index.html" aria-current="page">Home</a><a href="features.html">Features</a><a href="donate.html" class="don">Donate</a><a href="downloads.html" class="dl">Downloads</a><a href="manual.html">Manual</a><a href="about.html">About Us</a><a href="support.html">Support</a></nav></div></header>
+<main>
 <section class="band">
   <div class="wrap hero">
     <div>
@@ -69,7 +27,7 @@ details p{color:var(--muted);margin:10px 0 0}
       <h1 class="wordmark">LADON</h1>
       <p class="lead">Turn a spare Android phone into a home security camera. Watch it live from your own phone, at home or anywhere with internet. No account, no monthly fee, no new hardware.</p>
       <div class="btns">
-        <a class="btn" href="#download">Download for Android</a>
+        <a class="btn" href="downloads.html">Download for Android</a>
         <a class="btn ghost" href="manual.html">Read the manual</a>
       </div>
       <p class="muted" style="margin-top:18px;font-size:14px">Named after Ladon, the dragon of Greek myth who never slept while guarding the golden apples.</p>
@@ -109,7 +67,6 @@ details p{color:var(--muted);margin:10px 0 0}
     </div>
   </div>
 </section>
-
 <section class="band alt" id="how">
   <div class="wrap">
     <h2>Set up in three steps</h2>
@@ -122,11 +79,10 @@ details p{color:var(--muted);margin:10px 0 0}
     <p class="muted" style="margin-top:18px">The phones do not need to be on the same Wi‑Fi. Each just needs an internet connection.</p>
   </div>
 </section>
-
 <section class="band" id="features">
   <div class="wrap">
-    <h2>What Ladon does today</h2>
-    <p class="lead" style="margin-bottom:24px">Everything below works in the current version of the app.</p>
+    <h2>What Ladon does</h2>
+    <p class="lead" style="margin-bottom:24px">A full home camera system from phones you already own.</p>
     <div class="grid">
       <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="24" height="20" rx="4"/><path d="M28 17l8-5v16l-8-5"/></svg><h3>Live video and sound</h3><p>Watch and listen from anywhere with internet. Pinch to zoom, go full screen, and switch on night view to brighten a dark room.</p></div>
       <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 28V18a10 10 0 0 1 20 0v10l3 4H7z"/><path d="M17 36h6"/></svg><h3>Alerts on your phone</h3><p>Get a notification for motion, a person, a loud sound, a low camera battery, or a camera going offline, even when Ladon is closed.</p></div>
@@ -134,103 +90,33 @@ details p{color:var(--muted);margin:10px 0 0}
       <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="8" width="32" height="24" rx="3"/><path d="M17 15l8 5-8 5z" fill="currentColor"/></svg><h3>Clips and timeline</h3><p>The camera saves a short video whenever something happens. Scroll back through a timeline of people, motion, sound and video.</p></div>
       <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 4l14 6v10c0 9-6 15-14 18C12 35 6 29 6 20V10z"/><path d="M14 20l4 4 8-8"/></svg><h3>Arm, disarm and schedules</h3><p>Turn alerts and clips off when you’re home and on when you’re out, or set armed times, such as weeknights from 10 pm to 7 am.</p></div>
       <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="6" width="32" height="28" rx="2"/><path d="M4 20h32M20 6v28"/><rect x="20" y="20" width="16" height="14" fill="currentColor" opacity=".5"/></svg><h3>Activity zones</h3><p>Choose which parts of the picture count, so a busy road or a swaying tree doesn’t set it off.</p></div>
-      <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="14" y="4" width="12" height="20" rx="6"/><path d="M8 20a12 12 0 0 0 24 0M20 32v5"/></svg><h3>Talk through the camera</h3><p>Tap Talk and your voice plays out of the camera phone’s speaker. Say hello to the dog, or tell a visitor you’re on your way.</p></div>
-      <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 30h16M14 30l2-14h8l2 14M20 16V8M12 10l-4-4M28 10l4-4"/></svg><h3>Siren, light and flip</h3><p>Sound a loud siren, turn on the camera phone’s flashlight, or switch between its front and back camera, all from your phone.</p></div>
-      <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="6" fill="currentColor"/></svg><h3>Record and take photos</h3><p>Save video and photos of the live view straight to your own phone’s gallery.</p></div>
-      <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 6a14 14 0 1 0 12 20A11 11 0 0 1 22 6z"/></svg><h3>Runs quietly in the background</h3><p>The camera keeps working with its screen black, and starts again by itself if the phone restarts.</p></div>
-      <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="14" cy="14" r="6"/><circle cx="28" cy="16" r="5"/><path d="M4 34c0-6 5-10 10-10s10 4 10 10M22 34c0-5 3-8 6-8s8 3 8 8"/></svg><h3>Share with family</h3><p>Give each person their own guest code and choose what they can do, from view only to everything. Remove anyone at any time.</p></div>
-      <div class="card"><svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="8" y="18" width="24" height="18" rx="3"/><path d="M13 18v-5a7 7 0 0 1 14 0v5"/><circle cx="20" cy="27" r="2.5" fill="currentColor"/></svg><h3>PIN and fingerprint lock</h3><p>Lock Ladon so nobody else can watch your cameras or switch off the camera phone.</p></div>
     </div>
+    <p style="margin-top:22px"><a class="btn ghost" href="features.html">See every feature</a></p>
   </div>
 </section>
-
-<section class="band alt" id="download">
-  <div class="wrap split">
-    <div>
-      <h2>Download Ladon</h2>
-      <p class="lead">Ladon is an Android app. It isn’t on the Google Play Store yet, so you install it straight from this site.</p>
-      <div class="btns"><a class="btn" href="downloads/Ladon-latest.apk">Download Ladon for Android</a></div>
-      <p class="muted" style="margin-top:10px;font-size:14px">Version 0.2.21 · about 14 MB · free</p>
-      <h3 style="margin-top:28px">Installing it</h3>
-      <ol class="install">
-        <li>Tap the download button on each phone and open the file when it finishes.</li>
-        <li>If Android asks, allow your browser to <b>install unknown apps</b>, then go back.</li>
-        <li>Tap <b>Install</b>. If Play Protect says the app is unrecognised, tap <b>More details</b>, then <b>Install anyway</b>.</li>
-        <li>Open Ladon and allow the camera and microphone when asked.</li>
-      </ol>
-      <div class="note">Already have Ladon? Download and install the new version over the top. Your cameras and settings stay. If Android says “App not installed”, you have a very early test version: uninstall it first.</div>
-      <p><a href="manual.html#install">Step-by-step install guide with more detail</a></p>
-    </div>
-    <div>
-      <h3>What you need</h3>
-      <ul class="req">
-        <li><span>Phones</span><span>Two Android phones (one camera, one to watch)</span></li>
-        <li><span>Android version</span><span>Android 7.0 or newer</span></li>
-        <li><span>Internet</span><span>Wi‑Fi or mobile data on both</span></li>
-        <li><span>Power</span><span>Keep the camera phone plugged in</span></li>
-        <li><span>Account</span><span>None needed</span></li>
-        <li><span>iPhone</span><span>Not yet. It’s on the roadmap</span></li>
-      </ul>
-      <h3 style="margin-top:28px">Private by design</h3>
-      <p class="muted">Video goes straight from your camera phone to your phone over an encrypted connection. Ladon has no accounts and ghosted.technologies doesn’t keep your video. Recordings are saved only on your own phone, and motion clips stay on the camera phone. Alerts contain only the camera’s name and what happened. Ladon shows ads from Google AdMob. <a href="manual.html#privacy">How your video travels</a></p>
-    </div>
+<section class="band alt">
+  <div class="wrap split2">
+    <div><h2>Built by one person</h2><p class="lead">Ladon is made independently by ghosted.technologies. If it keeps an eye on your home, you can help keep it going.</p></div>
+    <div class="btns" style="margin-top:0;align-items:center"><a class="btn" href="donate.html">Donate</a><a class="btn ghost" href="about.html">About us</a></div>
   </div>
 </section>
-
-<section class="band" id="roadmap">
-  <div class="wrap">
-    <h2>Coming to Ladon</h2>
-    <p class="lead" style="margin-bottom:24px">Ladon is new and growing. This is what we’re building next, roughly in order.</p>
-    <div class="road">
-      <div class="card"><h3>Accounts</h3><ul><li>Sign in once and your cameras appear on all your phones</li><li>Family sharing linked to accounts</li></ul></div>
-      <div class="card"><h3>Stronger privacy</h3><ul><li>End-to-end encrypted clips and connections</li></ul></div>
-      <div class="card"><h3>iPhone</h3><ul><li>An iPhone version of Ladon</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="band alt" id="faq">
-  <div class="wrap" style="max-width:820px">
-    <h2>Questions</h2>
-    <details><summary>Is Ladon free?</summary><p>Yes. Ladon is free to download and use, with no subscription. It shows ads to pay for itself.</p></details>
-    <details><summary>Do both phones need to be on the same Wi‑Fi?</summary><p>No. The camera phone and your phone can be anywhere, as long as both have internet.</p></details>
-    <details><summary>Will I get an alert when my phone is in my pocket?</summary><p>Yes. Ladon sends a notification for motion, a person, a loud sound, a low camera battery, or a camera going offline and coming back, even when Ladon is closed. Open “Watch my cameras” once and allow notifications.</p></details>
-    <details><summary>Who else can see my camera?</summary><p>Only people with a code for it. To share, give each person their own guest code and choose what they can do; you can remove them any time. If your main code ever gets out, tap “New code” on the camera phone and every old viewer is cut off.</p></details>
-    <details><summary>Where do my recordings go?</summary><p>Videos and photos you save go onto the phone you are watching from, in Movies/Ladon and Pictures/Ladon. Motion clips are kept on the camera phone, and you can save any of them to your phone. Nothing is uploaded to us.</p></details>
-    <details><summary>Why does Android warn me when I install it?</summary><p>Because Ladon comes from this website instead of the Play Store, Android shows a warning for any app installed this way. Only download Ladon from this site.</p></details>
-    <details><summary>Can I try it with only one phone?</summary><p>Yes. In “Watch my cameras”, add the built-in test camera. It shows a pretend room so you can try every button.</p></details>
-    <details><summary>Does it work on iPhone?</summary><p>Not yet. An iPhone version is planned.</p></details>
-    <p style="margin-top:20px"><a href="manual.html#troubleshooting">More help in the user manual</a></p>
-  </div>
-</section>
-
 <section class="band cta">
   <div class="wrap">
     <img src="ladon-mark.jpg" alt="The Ladon dragon shield logo">
     <h2>Give your old phone a new job</h2>
     <p class="lead" style="margin:0 auto">That phone in the drawer can watch your front door tonight.</p>
-    <div class="btns"><a class="btn" href="#download">Download Ladon</a><a class="btn ghost" href="manual.html">User manual</a></div>
+    <div class="btns"><a class="btn" href="downloads.html">Download Ladon</a><a class="btn ghost" href="manual.html">User manual</a></div>
   </div>
 </section>
-
-<footer class="band">
-  <div class="wrap">
-    <div>
-      <div class="gt">ghosted.technologies</div>
-      <p style="margin-top:6px">Makers of Ladon.<br>© 2026 ghosted.technologies. All rights reserved.</p>
-    </div>
-    <div>
-      <strong>Help</strong><br>
-      <a href="manual.html">User manual</a><br>
-      <a href="manual.html#troubleshooting">Troubleshooting</a><br>
-      <a href="manual.html#privacy">Privacy</a>
-    </div>
-    <div>
-      <strong>Contact</strong><br>
-      <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>
-    </div>
+</main>
+<footer class="site band">
+  <div class="wrap fwrap">
+    <div class="fcol fbrand"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="30" height="30"><b>LADON</b></a><p>Turn a spare Android phone into a home security camera. Free, with no account.</p></div>
+    <div class="fcol"><h4>Product</h4><a href="index.html">Home</a><a href="downloads.html">Downloads</a><a href="features.html">Features</a><a href="manual.html">Manual</a></div>
+    <div class="fcol"><h4>Help</h4><a href="about.html">About Us</a><a href="support.html">Support</a><a href="donate.html">Donate</a><a href="mailto:ghosted.technologies@proton.me">Email us</a><a href="sitemap.xml">Sitemap</a></div>
+    <div class="fcol"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
   </div>
+  <div class="wrap fbottom"><span class="gt">ghosted.technologies</span> &copy; 2026 ghosted.technologies. All rights reserved.</div>
 </footer>
-
 </body>
 </html>
