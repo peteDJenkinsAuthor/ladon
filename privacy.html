@@ -33,7 +33,7 @@
     <p>Ladon has no sign-up, no analytics and no crash-reporting service. We do not receive your name, email, phone number, contacts or location. The only information that reaches a server we run is described under “Alerts” below.</p>
 
     <h2>Live video and sound</h2>
-    <p>When you watch a camera, the two phones first find each other through PeerJS, a free public connection service, using an identifier made from the camera code. Video and sound then go directly between the phones over an encrypted WebRTC connection. If your network blocks a direct link, the encrypted stream is passed through a public relay (TURN) server, which forwards it but cannot read it. We do not receive, record or store your live video or sound.</p>
+    <p>When you watch a camera, the two phones first find each other through PeerJS, a free public connection service, using an identifier made from the camera code. Video and sound then go directly between the phones over an encrypted WebRTC connection. If your network blocks a direct link, as often happens on mobile data and some Wi‑Fi, the encrypted stream is passed through a relay (TURN) server, such as one run on Cloudflare, which forwards it but cannot see or keep it. We do not receive, record or store your live video or sound.</p>
 
     <h2>Recordings, photos and clips</h2>
     <p>Videos and photos you save while watching are stored only on the phone you saved them on, in Movies/Ladon and Pictures/Ladon. Motion clips and event snapshots are stored only on the camera phone, in Ladon’s private storage, until you delete them or the space limit you chose is reached. When you open a clip, it is sent directly to your phone over the same encrypted connection as live video.</p>

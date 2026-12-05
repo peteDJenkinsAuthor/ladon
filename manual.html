@@ -26,7 +26,7 @@
     <img src="ladon-mark.jpg" alt="Ladon dragon logo">
     <div>
       <h1>User manual</h1>
-      <p class="muted" style="margin-top:8px">Ladon version 0.2.26 beta for Android · ghosted.technologies · Updated December 2026</p>
+      <p class="muted" style="margin-top:8px">Ladon version 0.2.30 beta for Android · ghosted.technologies · Updated December 2026</p>
       <p class="no-print" style="margin-top:14px"><a class="btn" href="downloads/Ladon-User-Manual.pdf" download>Download the manual (PDF)</a></p>
     </div>
   </div>
@@ -75,7 +75,7 @@
     <li>An internet connection on both, through Wi‑Fi or mobile data. They don’t need to be on the same network.</li>
     <li>A charger for the camera phone. Streaming video uses a lot of battery.</li>
   </ul>
-  <p>Ladon is in <b>beta</b>: it works, but it is still new and changing quickly. Its icon, the pink Ladon dragon head with a camera lens, carries a small BETA badge. Each time Ladon opens, it shows a short welcome screen: the Ladon dragon and name, and lower down the ghosted.technologies logo with the release (BETA), the version number and the copyright. Tap it to skip straight in.</p>
+  <p>Ladon is in <b>beta</b>: it works, but it is still new and changing quickly. Its icon is the pixel-art Ladon dragon head with a camera lens, with a small BETA badge underneath while Ladon is in beta. Each time Ladon opens, it shows a short welcome screen: the Ladon dragon and name, and lower down the ghosted.technologies logo with the release (BETA), the version number and the copyright. Tap it to skip straight in.</p>
   <p>You can have several camera phones and watch all of them from one viewer phone. Only have one phone for now? You can still try Ladon with the built-in <a href="#test">test camera</a>.</p>
 </section>
 
@@ -182,7 +182,8 @@
     <tr><td>Events</td><td>Opens the <a href="#timeline">timeline</a> of what the camera has seen and heard.</td></tr>
   </table></div>
   <p>If you’re watching a camera someone shared with you, you only see the buttons they allowed.</p>
-  <p>If the connection drops, Ladon shows “Reconnecting…” and keeps trying on its own. You don’t need to do anything.</p>
+  <p>If the connection drops, Ladon shows “Reconnecting…” and keeps trying on its own. You don’t need to do anything. When the internet comes back, or your phone switches between Wi‑Fi and mobile data, Ladon reconnects straight away.</p>
+  <p>If the camera is online but its video can’t get through to you, Ladon says so, rather than calling the camera offline. See <a href="#troubleshooting">Troubleshooting</a>.</p>
 </section>
 
 <section id="alerts">
@@ -315,7 +316,7 @@
     <li><b>Security › Lock Ladon with a PIN</b> and <b>Unlock with fingerprint too:</b> see <a href="#lock">Lock Ladon</a>.</li>
     <li><b>Use this phone as a camera</b> or <b>Go to the start screen:</b> switch what this phone is doing.</li>
     <li><b>Remove all cameras from this phone:</b> clears your camera list.</li>
-    <li><b>About:</b> the version of Ladon you have, privacy information and credits, with the Ladon dragon and the ghosted.technologies logo.</li>
+    <li><b>About:</b> the full-body Ladon dragon, the version of Ladon you have, privacy information and credits, with the ghosted.technologies logo at the bottom.</li>
   </ul>
 </section>
 
@@ -350,7 +351,7 @@
   <div class="flow">
     <div><b>1. Finding each other</b>Both phones contact a free public connection service (PeerJS) so they can find each other using the camera code.</div>
     <div><b>2. Connecting</b>Video and sound then go directly between the two phones over an encrypted link.</div>
-    <div><b>3. If a direct link fails</b>Some networks block direct links. The encrypted video is then passed through a public relay server, which can’t read it.</div>
+    <div><b>3. If a direct link fails</b>Some networks, often mobile data and some Wi‑Fi, block direct links. The encrypted video then passes through a relay server, such as one on Cloudflare, which can’t see or keep it.</div>
   </div>
   <ul>
     <li>Live video and sound are always encrypted in transit.</li>
@@ -379,6 +380,10 @@
     <li>Check the code matches the one on the camera phone. If someone tapped New code, you need to add the camera again. If it was a guest code, the owner may have removed it.</li>
     <li>Try switching your phone between Wi‑Fi and mobile data, then tap Try again.</li>
   </ul>
+  <h3>“Video can’t get through”</h3>
+  <p>The camera is online, but the two phones’ networks can’t pass video between them right now. Put one of the phones on Wi‑Fi, or close and reopen Ladon on the camera phone, then try again.</p>
+  <h3>Several cameras look offline at once</h3>
+  <p>That was a problem in older versions when you checked several cameras together. Update both phones to the latest Ladon.</p>
   <h3>I can’t see the buttons</h3>
   <p>They hide after a few seconds. Tap the video to show them.</p>
   <h3>Black picture or no picture</h3>
