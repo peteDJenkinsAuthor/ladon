@@ -89,7 +89,7 @@ details{border-bottom:1px solid #22142f;padding:14px 0}
 summary{cursor:pointer;font-weight:600;font-size:17px}
 details p{color:var(--muted);margin:10px 0 0}
 .cta{text-align:center}
-.cta img{width:120px;margin:0 auto 10px}
+.cta img{width:220px;height:auto;margin:0 auto 10px}
 .cta .btns{justify-content:center}
 
 /* ---- page styles (manual) ---- */
@@ -174,3 +174,31 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
 .fcol a:hover{color:var(--ink)}
 .fbrand p{margin:8px 0 0}
 .fbottom{margin-top:28px;padding-top:18px;border-top:1px solid #1f1230;display:flex;gap:8px 16px;flex-wrap:wrap}
+
+.mascot{margin:0 auto 28px;text-align:center}
+.mascot-sprite{display:block;width:260px;max-width:70%;height:auto;margin:0 auto}
+.mascot-co{display:block;width:78px;height:auto;margin:14px auto 0}
+@media print{
+  @page{size:A4;margin:16mm 14mm}
+  :root{color-scheme:light;--bg:#fff;--card:#f6f0fa;--card2:#efe4f7;--line:#d8c6e6;--ink:#111;--muted:#555}
+  html,body{background:#fff!important;color:#111!important;font-size:10.5pt}
+  .doc p,.doc li,.lead{color:#1a1a1a!important}
+  .doc section{padding-bottom:10pt!important;margin-bottom:10pt!important;border-bottom:1px solid #e6dcef!important}
+  .doc{max-width:none!important}
+  .toc,.toc *{background:none!important}
+  header.nav,footer.site,.no-print,.skip{display:none!important}
+  .toc{position:static!important;break-after:page;font-size:12pt}
+  .toc a{color:#222!important;border-left-color:#d8c6e6!important}
+  .toc::before{content:"Contents";display:block;font:700 16pt Orbitron,sans-serif;color:#8B2FD9;margin:10pt 0 6pt}
+  .band{padding:0!important;background:none!important}
+  .layout{display:block!important}
+  .doc a{color:#8B2FD9;text-decoration:none}
+  .mhead h1{color:#c2186f!important;text-shadow:none!important}
+  .doc h2{color:#8B2FD9!important;break-after:avoid;page-break-after:avoid;margin-top:18pt}
+  .doc h3{color:#222!important;break-after:avoid}
+  .doc section{break-inside:auto}
+  .muted{color:#555!important}
+  .note,.flow>div,.tbl table,.tbl td,.tbl th{background:#f6f0fa!important;color:#111!important;border-color:#d8c6e6!important;box-shadow:none!important}
+  .k{background:#efe4f7!important;color:#111!important;border-color:#d0bde0!important}
+  tr,img,.note,.flow>div{break-inside:avoid}
+}
