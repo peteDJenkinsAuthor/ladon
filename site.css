@@ -8,7 +8,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:#ff7cc0}
+a{color:#FC03B6;text-decoration:none}
 a:hover{color:#fff}
 img{max-width:100%;display:block}
 h1,h2,h3{line-height:1.1;letter-spacing:-.01em;margin:0}
@@ -177,7 +177,6 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
 
 .mascot{margin:0 auto 28px;text-align:center}
 .mascot-sprite{display:block;width:260px;max-width:70%;height:auto;margin:0 auto}
-.mascot-co{display:block;width:78px;height:auto;margin:14px auto 0}
 @media print{
   @page{size:A4;margin:16mm 14mm}
   :root{color-scheme:light;--bg:#fff;--card:#f6f0fa;--card2:#efe4f7;--line:#d8c6e6;--ink:#111;--muted:#555}
