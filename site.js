@@ -14,3 +14,8 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
   head.querySelector(".wrap").appendChild(m);
 })();
+
+(function(){var c=document.querySelector('.carousel');if(!c)return;var s=c.querySelectorAll('.slide'),d=c.querySelectorAll('.dots button'),i=0,t;
+function go(n){s[i].classList.remove('on');d[i].removeAttribute('aria-current');i=(n+s.length)%s.length;s[i].classList.add('on');d[i].setAttribute('aria-current','true');}
+function start(){clearInterval(t);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)t=setInterval(function(){go(i+1)},5000);}
+d.forEach(function(b,n){b.addEventListener('click',function(){go(n);start();});});start();})();

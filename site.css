@@ -131,7 +131,7 @@ td:first-child{white-space:nowrap;font-weight:600}
 .nav .wrap{flex-wrap:nowrap;position:relative}
 .nav nav{flex-wrap:wrap;align-items:center}
 .nav nav a.dl{color:#fff;background:linear-gradient(90deg,var(--pink),var(--purple));padding:6px 14px;border-radius:10px}
-.nav nav a.don{color:#ff8fc8}
+.nav nav a.don{color:#00D632}
 .burger{display:none;margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--ink);cursor:pointer;padding:9px}
 .burger svg{width:24px;height:24px}
 .burger .i-x{display:none}
@@ -202,3 +202,16 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
   .k{background:#efe4f7!important;color:#111!important;border-color:#d0bde0!important}
   tr,img,.note,.flow>div{break-inside:avoid}
 }
+
+/* hero carousel */
+.hero-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px}
+.hero-c .btns{justify-content:center}
+.hero-text{max-width:720px}
+.carousel{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000;border:1px solid #3a2250;box-shadow:0 0 40px rgba(139,47,217,.35)}
+.carousel .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.carousel .slide.on{opacity:1}
+.carousel .slide img{width:100%;height:100%;object-fit:contain;display:block}
+.carousel .dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:8px;z-index:2}
+.carousel .dots button{width:10px;height:10px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.4);cursor:pointer}
+.carousel .dots button[aria-current]{background:#E8338F}
+@media(prefers-reduced-motion:reduce){.carousel .slide{transition:none}}
