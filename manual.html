@@ -26,7 +26,7 @@
     <img src="ladon-mark.jpg" alt="Ladon dragon logo">
     <div>
       <h1>User manual</h1>
-      <p class="muted" style="margin-top:8px">Ladon version 0.2.31 beta for Android · <a href="https://petedjenkinsauthor.github.io/ghosted-technologies">ghosted.technologies</a> · Updated December 2026</p>
+      <p class="muted" style="margin-top:8px">Ladon version 0.2.33 beta for Android · <a href="https://petedjenkinsauthor.github.io/ghosted-technologies">ghosted.technologies</a> · Updated December 2026</p>
       <p class="no-print" style="margin-top:14px"><a class="btn" href="downloads/Ladon-User-Manual.pdf" download>Download the manual (PDF)</a></p>
     </div>
   </div>
@@ -115,7 +115,7 @@
   <p>If you’ve set a <a href="#lock">PIN</a>, you need it to wake the screen.</p>
   <p>The camera also keeps running if you press the power button or switch to another app, as long as you have tapped <span class="k">Allow</span> next to “Battery saver exception”. A small notification shows that the Ladon camera is on.</p>
   <h3>Starting again after a restart</h3>
-  <p>Tick <b>Start the camera again after this phone restarts</b>. For Ladon to reopen fully by itself, Android needs “Display over other apps” turned on for Ladon; Ladon shows an <span class="k">Open setting</span> button for this. Without it, you get a notification after the restart that you tap to start the camera.</p>
+  <p>Tick <b>Help me restart the camera after this phone restarts</b>. After a power cut or an update, Ladon gets the camera going again. On newer versions of Android, it shows a notification instead: tap it to turn the camera back on.</p>
 
   <h3>Camera screen controls</h3>
   <div class="tbl"><table>
@@ -129,7 +129,7 @@
     <tr><td>Sound alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
     <tr><td>Person detection</td><td>Off alerts on any motion. On only alerts when a person is seen.</td></tr>
     <tr><td>Battery saver exception</td><td>Tap <b>Allow</b> so Android lets the camera keep running in the background.</td></tr>
-    <tr><td>Start the camera again after this phone restarts</td><td>Tick this so the camera comes back on its own after a power cut or update.</td></tr>
+    <tr><td>Help me restart the camera after this phone restarts</td><td>Tick this so the camera comes back after a power cut or update. On newer Android you tap a notification to turn it back on.</td></tr>
     <tr><td>Stop camera</td><td>Turns the camera off and returns to the start screen.</td></tr>
   </table></div>
   <p>You can change most of these settings later from your own phone, too (see <a href="#settings">Change a camera’s settings</a>).</p>
@@ -166,7 +166,7 @@
 <section id="watch">
   <h2>Watch live</h2>
   <p>When you open a camera, Ladon connects and shows live video. The top shows the camera’s name, its battery level (with ⚡ when charging) and which lens it’s using. Sound starts off; tap <span class="k">Sound</span> to hear the room.</p>
-  <p>The buttons fade away after a few seconds so you can see the whole picture. <b>Tap the video to bring them back.</b> Tap the full-screen button at the top right to fill the screen; press back to leave full screen.</p>
+  <p>The buttons stay on screen below the video, and the picture is sized to fit between the title bar and the buttons. Tap the full-screen button at the top right to fill the screen. Full screen turns to match the camera: upright for a camera standing on end, sideways for one lying flat. There are no ads in full screen. In full screen the buttons fade away after a few seconds; tap the video to bring them back, and press back to leave.</p>
   <p><b>Zoom:</b> pinch the picture with two fingers to zoom in, and drag to move around. The zoom level shows in the corner.</p>
   <div class="tbl"><table>
     <tr><th>Button</th><th>What it does</th></tr>
@@ -336,7 +336,7 @@
   <h2>Tips for the camera phone</h2>
   <ul>
     <li><b>Keep it charging.</b> Use a charger and cable long enough to reach where the phone stands.</li>
-    <li><b>Allow it to run in the background.</b> Tap <span class="k">Allow</span> next to “Battery saver exception” and tick “Start the camera again after this phone restarts”.</li>
+    <li><b>Allow it to run in the background.</b> Tap <span class="k">Allow</span> next to “Battery saver exception” and tick “Help me restart the camera after this phone restarts”.</li>
     <li><b>Stand it securely.</b> A cheap phone stand, or a stack of books, works. Point the back camera at the area you care about; it is usually sharper than the front one.</li>
     <li><b>Check the Wi‑Fi.</b> A strong signal gives smoother video. If the picture is choppy, set Video quality to Low.</li>
     <li><b>Use person detection</b> if the camera can see a pet or busy area, so you only hear about people.</li>
@@ -385,7 +385,7 @@
   <h3>Several cameras look offline at once</h3>
   <p>That was a problem in older versions when you checked several cameras together. Update both phones to the latest Ladon.</p>
   <h3>I can’t see the buttons</h3>
-  <p>They hide after a few seconds. Tap the video to show them.</p>
+  <p>In full screen they hide after a few seconds. Tap the video to show them.</p>
   <h3>Black picture or no picture</h3>
   <p>Ladon may not have camera permission. On the camera phone go to Settings › Apps › Ladon › Permissions and allow Camera and Microphone. Then reopen Ladon.</p>
   <h3>I can’t hear anything</h3>
