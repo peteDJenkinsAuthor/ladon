@@ -18,3 +18,8 @@
 (function(){var c=document.querySelector('.carousel');if(!c)return;var s=c.querySelectorAll('.slide'),i=0;
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 setInterval(function(){s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on');},5000);})();
+
+// footer: "Last updated" shows when this page was last published
+(function(){function f(){var t=document.querySelector('time[data-updated]');if(!t)return;var d=new Date(document.lastModified);if(isNaN(d)||Date.now()-d<0)return;
+t.textContent=d.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});t.setAttribute('datetime',d.toISOString().slice(0,10));}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();})();
