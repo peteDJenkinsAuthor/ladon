@@ -130,7 +130,7 @@ td:first-child{white-space:nowrap;font-weight:600}
 .nav{padding-block:8px}
 .nav .wrap{flex-wrap:nowrap;position:relative}
 .nav nav{flex-wrap:wrap;align-items:center}
-.nav nav a.dl{color:#fff;background:linear-gradient(90deg,var(--pink),var(--purple));padding:6px 14px;border-radius:10px}
+.nav nav a.dl{color:#FC03B6;font-weight:600}
 .nav nav a.don{color:#00D632}
 .burger{display:none;margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--ink);cursor:pointer;padding:9px}
 .burger svg{width:24px;height:24px}
@@ -211,3 +211,42 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
 .carousel .slide.on{opacity:1}
 .carousel .slide img{width:100%;height:100%;object-fit:contain;display:block}
 @media(prefers-reduced-motion:reduce){.carousel .slide{transition:none}}
+
+/* downloads: platform boxes (layout from the Cerberus site, Ladon colours) */
+.dl-head{margin-bottom:8px}.dl-head .lead{margin:0}
+.platforms{display:flex;flex-direction:column;gap:12px;margin:18px 0 0}
+.pgroup{font:700 18px Orbitron,sans-serif;letter-spacing:.06em;text-transform:uppercase;border-left:3px solid var(--pink);padding-left:10px;margin:22px 0 6px}
+.pflex{display:flex;gap:14px;align-items:stretch}
+.pflex>.plat{flex:1 1 0;min-width:0}
+.plat{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:22px 16px 18px;border-radius:16px;background:var(--card);border:1px solid #2a1840;transition:border-color .2s,box-shadow .2s,transform .2s}
+.plat.live{border-color:var(--line)}
+.plat.live:hover{transform:translateY(-2px);border-color:var(--pink);box-shadow:0 0 22px rgba(232,51,143,.3)}
+.plat .pic{width:52px;height:52px;object-fit:contain;margin-bottom:6px}
+.plat .pname{font:700 17px Orbitron,sans-serif;letter-spacing:.04em;color:var(--ink)}
+.plat .pstat{font-size:13px;font-weight:700;color:var(--pink);text-transform:uppercase;letter-spacing:.08em}
+.plat p{color:var(--muted);font-size:15px;margin:6px 0 12px;flex:1}
+.plat:not(.live){opacity:.62}.plat:not(.live) .pstat{color:var(--muted)}
+.plat .soon{font-size:13px;border:1px dashed var(--line);border-radius:999px;padding:6px 14px;color:var(--muted);white-space:nowrap}
+.plat .btn{min-height:44px;padding:10px 18px}
+@media(max-width:720px){.pflex{flex-direction:column;gap:12px}.pflex>.plat{flex:none}}
+
+/* PDF manual cover: only in print */
+.pdf-cover{display:none}
+@media print{
+  @page{size:A4;margin:16mm 14mm 18mm;
+    @bottom-left{content:"Ladon user manual · ghosted.technologies";font:8px Inter,sans-serif;color:#777}
+    @bottom-right{content:counter(page) " / " counter(pages);font:8px Inter,sans-serif;color:#777}}
+  @page:first{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+  .mtop{display:none!important}
+  .pdf-cover{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;width:210mm;height:296mm;box-sizing:border-box;padding:30mm 22mm 20mm;break-after:page;page-break-after:always;color:#f6eefa;
+    background:radial-gradient(ellipse at 50% 30%,rgba(232,51,143,.28),transparent 55%),radial-gradient(ellipse at 50% 85%,rgba(30,123,255,.18),transparent 60%),#000;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pc-icon{width:105mm;height:105mm;object-fit:contain;mix-blend-mode:lighten}
+  .pc-title{font:700 44pt/1 Orbitron,sans-serif;letter-spacing:.08em;color:#FC03B6;text-shadow:0 0 6px rgba(30,123,255,.95),0 0 20px rgba(30,123,255,.6);margin-top:8mm}
+  .pc-sub{font:700 13pt Inter,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:#FC03B6;margin-top:6mm}
+  .pc-tag{max-width:130mm;color:#cdbbd9!important;font-size:11pt;line-height:1.5;margin-top:8mm}
+  .pc-foot{margin-top:auto;display:flex;align-items:center;gap:5mm;text-align:left}
+  .pc-foot img{width:16mm;height:auto}
+  .pc-foot b{display:block;font:600 12pt Orbitron,sans-serif;color:#7fe3ff;text-shadow:0 0 8px rgba(60,200,234,.7)}
+  .pc-foot span{font-size:9pt;color:#b9a3c8}
+}
