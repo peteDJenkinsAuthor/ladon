@@ -284,3 +284,6 @@ footer.site .fcontact li{margin:0}
 
 /* Footer col 1 widened 50% (Dec 6): link columns shrink to their content, col 1 takes the rest */
 @media (min-width:721px){footer.site .fwrap{grid-template-columns:minmax(0,1fr) repeat(3,max-content);column-gap:28px}footer.site .fbrand{padding-right:0}}
+/* Subtle hover on non-link boxes (Dec 6): border lifts a shade, soft glow, no movement (they aren't clickable) */
+.card:not(.link),.step,.toc,.plat:not(.live),.note{transition:border-color .2s ease,box-shadow .2s ease}
+@media (hover:hover){.card:not(.link):hover,.step:hover,.toc:hover,.plat:not(.live):hover{border-color:#4a2a6a;box-shadow:0 8px 24px rgba(0,0,0,.35),0 0 14px rgba(232,51,143,.12)}.note:hover{box-shadow:0 0 14px rgba(30,123,255,.14)}}
