@@ -250,3 +250,4 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
   .pc-foot b{display:block;font:600 12pt Orbitron,sans-serif;color:#7fe3ff;text-shadow:0 0 8px rgba(60,200,234,.7)}
   .pc-foot span{font-size:9pt;color:#b9a3c8}
 }
+.pc-foot b a{color:inherit}
