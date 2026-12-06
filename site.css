@@ -155,7 +155,8 @@ a.card.link:hover{border-color:var(--pink)}
 .about-grid{display:grid;gap:32px;align-items:center;grid-template-columns:minmax(0,1fr)}
 @media(min-width:860px){.about-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
 .about-photo{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;max-width:520px;border-radius:20px;border:1px solid var(--line);box-shadow:0 0 40px rgba(30,123,255,.18)}
-.role{color:#9cc4ff;font-weight:600}
+.role{color:var(--ink);font-weight:700}
+.role a{font-weight:700}
 .legal h2{font-size:clamp(20px,2.4vw,26px);margin-top:28px}
 .legal p,.legal li{color:#e0d2ea}
 .tiers{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin:16px 0}
@@ -257,5 +258,5 @@ a[href^="https://petedjenkinsauthor.github.io/ghosted-technologies"]{color:#3cc8
 a[href^="https://petedjenkinsauthor.github.io/ghosted-technologies"]:hover{color:#9be9ff!important;text-shadow:0 0 8px rgba(60,200,234,.6)}
 a[href*="petedjenkinsauthor.github.io/cerberus"]{color:#e0364a!important}
 a[href*="petedjenkinsauthor.github.io/cerberus"]:hover{color:#ff6b7a!important}
-a[href*="sentinelcybercolorado.com"]{color:#D8D8E0!important;text-shadow:0 0 6px rgba(155,16,32,.95),0 0 12px rgba(122,10,20,.8)}
-a[href*="sentinelcybercolorado.com"]:hover{color:#F4F2EE!important;text-shadow:0 0 8px rgba(155,16,32,.9)}
+a[href*="sentinelcybercolorado.com"]{color:#e8505f!important}
+a[href*="sentinelcybercolorado.com"]:hover{color:#ff8a95!important}
