@@ -271,3 +271,8 @@ footer.site .brand img{flex:none}
 footer.site h4{font:700 12px Orbitron,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:4px 0 10px}
 footer.site .fbrand p{margin:10px 0 0;max-width:320px}
 footer.site .fbottom{display:block;text-align:center;font-size:13px}
+/* footer brand block fills its whole column */
+footer.site .fbrand,footer.site .fbrand p{max-width:none}
+footer.site .fwrap{grid-template-columns:minmax(0,1fr) repeat(3,minmax(110px,150px))}
+@media (min-width:721px){footer.site .fbrand{padding-right:clamp(16px,4vw,64px)}footer.site .fbrand p{font-size:15px;line-height:1.6}}
+@media (max-width:720px){footer.site .fwrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
