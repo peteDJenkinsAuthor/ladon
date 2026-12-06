@@ -251,3 +251,11 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
   .pc-foot span{font-size:9pt;color:#b9a3c8}
 }
 .pc-foot b a{color:inherit}
+
+/* links to sister sites take that site's own colour */
+a[href^="https://petedjenkinsauthor.github.io/ghosted-technologies"]{color:#3cc8ea!important}
+a[href^="https://petedjenkinsauthor.github.io/ghosted-technologies"]:hover{color:#9be9ff!important;text-shadow:0 0 8px rgba(60,200,234,.6)}
+a[href*="petedjenkinsauthor.github.io/cerberus"]{color:#e0364a!important}
+a[href*="petedjenkinsauthor.github.io/cerberus"]:hover{color:#ff6b7a!important}
+a[href*="sentinelcybercolorado.com"]{color:#D8D8E0!important;text-shadow:0 0 6px rgba(155,16,32,.95),0 0 12px rgba(122,10,20,.8)}
+a[href*="sentinelcybercolorado.com"]:hover{color:#F4F2EE!important;text-shadow:0 0 8px rgba(155,16,32,.9)}
