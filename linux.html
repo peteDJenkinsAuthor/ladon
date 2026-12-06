@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ladon for Linux - Download</title>
+<meta name="description" content="Download the Ladon beta for Linux (.deb or AppImage) and watch your Ladon cameras from your computer.">
+<link rel="canonical" href="https://petedjenkinsauthor.github.io/ladon/linux.html">
+<meta property="og:title" content="Downloads - Ladon">
+<meta property="og:description" content="Download the Ladon beta for Linux (.deb or AppImage) and watch your Ladon cameras from your computer.">
+<meta property="og:image" content="https://petedjenkinsauthor.github.io/ladon/og-image.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap">
+<link rel="stylesheet" href="site.css?v=18">
+<script src="site.js?v=6" defer></script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="favicon.png" alt="Ladon logo" width="34" height="34"><b>LADON</b></a><nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="donate.html" class="don">Donate</a><a href="downloads.html" class="dl" aria-current="page">Downloads</a><a href="manual.html">Manual</a><a href="about.html">About Us</a><a href="support.html">Support</a></nav></div></header>
+<main>
+<section class="band" id="download">
+  <div class="wrap split">
+    <div>
+      <p class="muted" style="margin:0 0 6px"><a href="downloads.html">‹ All downloads</a></p>
+      <h1 class="ptitle">Ladon for Linux</h1>
+      <p class="lead">Watch your Ladon cameras from your Linux computer. The Linux app is a viewer: your cameras are still spare phones running the Ladon app.</p>
+      <div class="btns"><a class="btn" href="downloads/Ladon-linux-latest.deb" download>Download .deb (Ubuntu, Mint, Debian)</a><a class="btn ghost" href="downloads/Ladon-linux-latest.AppImage" download>Download AppImage (other Linux)</a></div>
+      <p class="muted" style="margin-top:10px;font-size:14px">Version 0.1.8 beta · about 100 MB each · free · 64-bit (x86_64)</p>
+      <h3 style="margin-top:28px">Ubuntu, Linux Mint, Pop!_OS, Debian, Zorin: the .deb (easiest)</h3>
+      <ol class="install">
+        <li>Download the <b>.deb</b> file.</li>
+        <li>Double-click it. Your Software app opens. Click <b>Install</b> and type your password.<br><span class="muted">If double-clicking doesn’t open an installer, open a Terminal in your Downloads folder and type <span class="k">sudo apt install ./Ladon-linux-latest.deb</span></span></li>
+        <li>Open <b>Ladon</b> from your apps menu.</li>
+      </ol>
+      <p class="muted">To update, install the newer .deb the same way. To remove Ladon: <span class="k">sudo apt remove ladon-desktop</span></p>
+      <h3 style="margin-top:28px">Fedora, Arch, openSUSE and others: the AppImage</h3>
+      <ol class="install">
+        <li>Download the <b>AppImage</b> file.</li>
+        <li>Right-click it, choose <b>Properties › Permissions</b>, and tick <b>Allow executing file as program</b>.<br><span class="muted">Or in a Terminal: <span class="k">chmod +x Ladon-linux-latest.AppImage</span></span></li>
+        <li>Double-click it to start Ladon.</li>
+      </ol>
+      <div class="note warn">AppImage won’t start? Install FUSE 2, which AppImages need: Fedora <span class="k">sudo dnf install fuse fuse-libs</span>, Arch <span class="k">sudo pacman -S fuse2</span>. On Ubuntu 24.04 and newer, use the .deb instead: Ubuntu’s security settings block this kind of AppImage.</div>
+      <h3 style="margin-top:28px">What it does</h3>
+      <ul style="padding-left:18px;color:var(--muted)">
+        <li>Click <b>Watch my cameras</b>, then <b>+</b>, and add each camera’s code from the camera phone</li>
+        <li>Live video and sound, talk through the camera phone’s speaker</li>
+        <li>Photos saved to Pictures/Ladon and videos to Videos/Ladon</li>
+        <li>Alerts as desktop notifications</li>
+        <li>A tray icon that keeps watching when the window is closed (on GNOME you may need the AppIndicator extension to see it)</li>
+        <li>An option in Settings to start Ladon when Linux starts</li>
+      </ul>
+    </div>
+    <div>
+      <img src="img/windows-start.jpg" alt="Ladon desktop start screen with the Watch my cameras button" width="460" height="860" style="display:block;width:100%;max-width:300px;height:auto;margin:0 auto 24px;border-radius:16px;border:1px solid var(--line)">
+      <h3>What you need</h3>
+      <ul class="req">
+        <li><span>Computer</span><span>64-bit (x86_64) Linux</span></li>
+        <li><span>Cameras</span><span>Spare Android phones running Ladon</span></li>
+        <li><span>Internet</span><span>On the computer and each camera phone</span></li>
+        <li><span>Account</span><span>None needed</span></li>
+      </ul>
+      <h3 style="margin-top:28px">Private by design</h3>
+      <p class="muted">Video goes straight from your camera phone to your computer over an encrypted connection. Ladon has no accounts and <a href="https://petedjenkinsauthor.github.io/ghosted-technologies">ghosted.technologies</a> doesn’t keep your video. Recordings and photos are saved only on your own computer.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site band">
+  <div class="wrap fwrap">
+    <div class="fcol fbrand"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="30" height="30"><b>LADON</b></a><p>Turn a spare Android phone into a home security camera. Free, with no account.</p><p class="fmeta">Android 7.0 or newer · Free beta · No account · Video goes straight between your phones, encrypted.</p><ul class="fcontact"><li><a href="https://petedjenkinsauthor.github.io/ghosted-technologies">ghosted.technologies</a> · Loveland, Colorado, United States</li><li><a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a></li><li>Last updated <time data-updated datetime="2026-12-05">December 5, 2026</time></li></ul></div>
+    <div class="fcol"><h4>Product</h4><a href="index.html">Home</a><a href="downloads.html">Downloads</a><a href="features.html">Features</a><a href="manual.html">Manual</a></div>
+    <div class="fcol"><h4>Help</h4><a href="about.html">About Us</a><a href="support.html">Support</a><a href="donate.html">Donate</a><a href="mailto:ghosted.technologies@proton.me">Email us</a><a href="sitemap.xml">Sitemap</a></div>
+    <div class="fcol"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+  </div>
+  <div class="wrap fbottom"><span>&copy; 2026 <a href="https://petedjenkinsauthor.github.io/ghosted-technologies">ghosted.technologies</a>. All rights reserved.</span></div>
+</footer>
+</body>
+</html>
