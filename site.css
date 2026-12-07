@@ -299,3 +299,8 @@ footer.site .fcontact li{margin:0}
 .nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 @media(max-width:900px){.nav nav{background:#0a0610}}
 .k{max-width:100%;overflow-wrap:anywhere}
+/* Dec 7: hover also shows on phones. Tapping a box gives the same lift + pink glow (no (hover:hover) gate) */
+.card:not(.link):hover,.card:not(.link):active,.step:hover,.step:active,.plat:not(.live):hover,.plat:not(.live):active,.flow>div:hover,.flow>div:active{transform:translateY(-2px);border-color:rgba(232,51,143,.55);box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 18px rgba(232,51,143,.18)}
+a.card.link{transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+a.card.link:hover,a.card.link:active{transform:translateY(-2px);border-color:var(--pink);box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 18px rgba(232,51,143,.22)}
+.card.lit,.step.lit,.plat.lit,.flow>div.lit{transform:translateY(-2px);border-color:rgba(232,51,143,.55);box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 18px rgba(232,51,143,.18)}
