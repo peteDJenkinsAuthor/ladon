@@ -242,7 +242,7 @@ footer.site{border-top:1px solid #1f1230;color:var(--muted);font-size:14px;paddi
   .pdf-cover{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;width:210mm;height:296mm;box-sizing:border-box;padding:30mm 22mm 20mm;break-after:page;page-break-after:always;color:#f6eefa;
     background:radial-gradient(ellipse at 50% 30%,rgba(232,51,143,.28),transparent 55%),radial-gradient(ellipse at 50% 85%,rgba(30,123,255,.18),transparent 60%),#000;
     -webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .pc-icon{width:105mm;height:105mm;object-fit:contain;mix-blend-mode:lighten}
+  .pc-icon{width:105mm;height:105mm;object-fit:contain;border-radius:16mm}
   .pc-title{font:700 44pt/1 Orbitron,sans-serif;letter-spacing:.08em;color:#FC03B6;text-shadow:0 0 6px rgba(30,123,255,.95),0 0 20px rgba(30,123,255,.6);margin-top:8mm}
   .pc-sub{font:700 13pt Inter,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:#FC03B6;margin-top:6mm}
   .pc-tag{max-width:130mm;color:#cdbbd9!important;font-size:11pt;line-height:1.5;margin-top:8mm}
