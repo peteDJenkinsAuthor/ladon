@@ -15,8 +15,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap">
-<link rel="stylesheet" href="site.css?v=21">
-<script src="site.js?v=8" defer></script>
+<link rel="stylesheet" href="site.css?v=22">
+<script src="site.js?v=9" defer></script>
 </head>
 <body>
 <header class="nav"><div class="wrap"><a class="brand" href="index.html"><img src="favicon.png" alt="Ladon logo" width="34" height="34"><b>LADON</b></a><nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="donate.html" class="don">Donate</a><a href="downloads.html" class="dl">Downloads</a><a href="manual.html" aria-current="page">Manual</a><a href="about.html">About Us</a><a href="support.html">Support</a></nav></div></header>
@@ -26,14 +26,14 @@
   <div class="pc-title">LADON</div>
   <div class="pc-sub">User manual</div>
   <p class="pc-tag">Turn a spare Android phone into a home security camera. No sign-up. No monthly fee. Video goes straight between your phones.</p>
-  <div class="pc-foot"><img src="img/ghost-logo.png" alt=""><div><b><a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a></b><span id="coverVer">Manual for Ladon 0.2.50 beta · Android</span></div></div>
+  <div class="pc-foot"><img src="img/ghost-logo.png" alt=""><div><b><a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a></b><span id="coverVer">Manual for Ladon 1.0.0 · Android</span></div></div>
 </div>
 <section class="band mtop" style="padding-bottom:24px">
   <div class="wrap mhead">
     <img src="ladon-mark.jpg?v=rec" alt="Ladon dragon logo">
     <div>
       <h1>User manual</h1>
-      <p class="muted" style="margin-top:8px">Ladon version 0.2.50 beta for Android · <a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> · Updated December 2026</p>
+      <p class="muted" style="margin-top:8px">Ladon version 1.0.0 for Android · <a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> · Updated December 2026</p>
       <p class="no-print" style="margin-top:14px"><a class="btn" href="downloads/Ladon-User-Manual.pdf" download>Download the manual (PDF)</a></p>
     </div>
   </div>
@@ -49,6 +49,8 @@
     <li><a href="#add">Add a camera to your phone</a></li>
     <li><a href="#list">Your camera list and groups</a></li>
     <li><a href="#watch">Watch live</a></li>
+    <li><a href="#sleep">Sleep and wake a camera</a></li>
+    <li><a href="#location">Find a camera phone</a></li>
     <li><a href="#alerts">Alerts</a></li>
     <li><a href="#person">Person detection</a></li>
     <li><a href="#timeline">Clips and the timeline</a></li>
@@ -65,8 +67,7 @@
     <li><a href="#privacy">Privacy and security</a></li>
     <li><a href="#troubleshooting">Troubleshooting</a></li>
     <li><a href="#updating">Updating Ladon</a></li>
-    <li><a href="#tv">Ladon on TV (in testing)</a></li>
-    <li><a href="#coming">Coming soon</a></li>
+    <li><a href="#tv">Ladon on TV (beta)</a></li>
   </ol>
 </nav>
 
@@ -85,7 +86,7 @@
     <li>An internet connection on both, through Wi‑Fi or mobile data. They don’t need to be on the same network.</li>
     <li>A charger for the camera phone. Streaming video uses a lot of battery.</li>
   </ul>
-  <p>Ladon is in <b>beta</b>: it works, but it is still new and changing quickly. Its icon is the pixel-art Ladon dragon head with a camera lens, with a small BETA badge underneath while Ladon is in beta. Each time Ladon opens, it shows a short welcome screen: the Ladon dragon and name, and lower down the <a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> logo with the release (BETA), the version number and the copyright. Tap it to skip straight in.</p>
+  <p>Each time Ladon opens, it shows a short welcome screen with the Ladon dragon, the version number and the <a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> logo. Tap it to skip straight in.</p>
   <p>You can have several camera phones and watch all of them from one viewer phone.</p>
 </section>
 
@@ -130,7 +131,7 @@
   <p>The badge at the top of the preview shows whether the camera is online and how many people are watching.</p>
 
   <h3>The screen goes black, and that’s normal</h3>
-  <p>About 10 seconds after the camera starts, the screen goes black to save power and keep the room dark. <b>The camera keeps watching and streaming while the screen is black.</b> If you wake it, it goes black again after 30 seconds without a touch.</p>
+  <p>When you set a phone as a camera, Ladon first shows you how to get its screen back. Tap <span class="k">Got it</span> to carry on, or tick <b>Don’t show this again</b>. After that, the screen goes black to save power and keep the room dark. <b>The camera keeps watching and streaming while the screen is black.</b> If you wake it, it goes black again after 30 seconds without a touch.</p>
   <p>To wake the screen, either:</p>
   <ul>
     <li><b>tap the screen three times</b> quickly, or</li>
@@ -151,6 +152,8 @@
     <tr><td>Saved clips</td><td>Shows whether clips are encrypted. See <a href="#timeline">Clips and the timeline</a>.</td></tr>
     <tr><td>Flip camera</td><td>Switches between the front and back camera.</td></tr>
     <tr><td>Screen off now</td><td>Blacks out the screen straight away.</td></tr>
+    <tr><td>Put the camera to sleep</td><td>Switches the camera and microphone off, or back on. See <a href="#sleep">Sleep and wake a camera</a>.</td></tr>
+    <tr><td>Show this phone’s location to my phones</td><td>Off unless you tick it. See <a href="#location">Find a camera phone</a>.</td></tr>
     <tr><td>Turn the screen off automatically</td><td>On by default. Untick it to keep the screen lit.</td></tr>
     <tr><td>Motion alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
     <tr><td>Sound alerts</td><td>Off, Low, Medium or High sensitivity.</td></tr>
@@ -177,7 +180,7 @@
 
 <section id="list">
   <h2>Your camera list and groups</h2>
-  <p><b>My cameras</b> shows a card for each camera with a recent picture from it. The dot and label in the corner show whether it’s <b>Online</b>, with its battery level, <b>offline</b>, or <b>Password needed</b>. Tap <span class="k">Try again</span> on an offline camera to check it again, or the refresh button at the top to check them all.</p>
+  <p><b>My cameras</b> shows a card for each camera with a recent picture from it. The dot and label in the corner show whether it’s <b>Online</b>, with its battery level, <b>asleep</b>, <b>offline</b>, or <b>Password needed</b>. Tap <span class="k">Try again</span> on an offline camera to check it again, or the refresh button at the top to check them all.</p>
   <p>Each card has three buttons:</p>
   <div class="tbl"><table>
     <tr><th>Button</th><th>What it does</th></tr>
@@ -212,6 +215,8 @@
     <tr><td>Photo</td><td>Saves a still picture of the live view to your phone.</td></tr>
     <tr><td>Siren</td><td>Sounds a loud alarm on the camera phone. Ladon first warns that this will make a loud noise and alert nearby people, and lets you pick the sound: <b>Siren</b>, <b>Yelp</b>, <b>Alarm beeps</b>, <b>Horn</b> or <b>Bell</b>. Tap <span class="k">OK</span> to start it. Ladon remembers your last choice. Tap Siren again to stop it, or it stops on its own after 30 seconds.</td></tr>
     <tr><td>Light</td><td>Turns the camera phone’s flashlight on or off, if it has one.</td></tr>
+    <tr><td>Sleep / Wake</td><td>Switches the camera and microphone off, or back on. See <a href="#sleep">Sleep and wake a camera</a>.</td></tr>
+    <tr><td>Location</td><td>Shows the camera phone on a map. Only appears if location is on for that camera.</td></tr>
     <tr><td>Flip</td><td>Switches the camera phone between its front and back camera.</td></tr>
     <tr><td>Night</td><td>Brightens a dark picture on your screen so you can see more. It doesn’t change what the camera records.</td></tr>
     <tr><td>Armed</td><td>Switches the camera between armed and disarmed. See <a href="#arming">Arm, disarm and schedules</a>.</td></tr>
@@ -220,6 +225,39 @@
   <p>If you’re watching a camera someone shared with you, you only see the buttons they allowed.</p>
   <p>If the connection drops, Ladon shows “Reconnecting…” and keeps trying on its own. You don’t need to do anything. When the internet comes back, or your phone switches between Wi‑Fi and mobile data, Ladon reconnects straight away.</p>
   <p>If the camera is online but its video can’t get through to you, Ladon says so, rather than calling the camera offline. See <a href="#troubleshooting">Troubleshooting</a>.</p>
+</section>
+
+<section id="sleep">
+  <h2>Sleep and wake a camera</h2>
+  <p>Put a camera to sleep when you don’t want it watching, for example while you’re home. Its camera and microphone switch off, and it doesn’t record or send motion and sound alerts. The phone stays connected so you can wake it from anywhere.</p>
+  <ul>
+    <li><b>Sleep:</b> open the live view and tap <span class="k">Sleep</span>.</li>
+    <li><b>Wake:</b> tap <span class="k">Wake</span> in the live view, or <span class="k">Wake camera</span> on its card in My cameras.</li>
+  </ul>
+  <p>This only switches the <b>camera</b> on and off. The camera phone’s screen stays as it was. You can also use <span class="k">Put the camera to sleep</span> on the camera phone itself. A sleeping camera stays asleep if Ladon restarts. People you share a camera with can’t put it to sleep or wake it.</p>
+  <h3>If the camera is offline</h3>
+  <p>Tap <span class="k">Wake camera</span> on its card. Ladon sends that phone a message asking it to reconnect, then keeps trying for about a minute. This works when the phone has dozed off or lost its connection for a while.</p>
+  <p>It can’t work if the phone is switched off, out of battery or has no internet. If Android has closed Ladon completely:</p>
+  <ul>
+    <li><b>Android 9 and older:</b> Ladon reopens itself, with the screen kept black.</li>
+    <li><b>Android 10 and newer:</b> Android doesn’t let apps reopen themselves, so the phone shows a notification that someone has to tap. To make this rare, tap <span class="k">Allow</span> next to “Battery saver exception” on the camera phone.</li>
+  </ul>
+</section>
+
+<section id="location">
+  <h2>Find a camera phone</h2>
+  <p>Ladon can show where a camera phone is, which helps if it’s moved or stolen. It’s off until you switch it on, and that can only be done on the camera phone.</p>
+  <ol>
+    <li>On the camera phone, tick <b>Show this phone’s location to my phones</b> and allow location when Android asks. The camera needs a <a href="#codes">password</a> first.</li>
+    <li>On your phone, open the camera’s settings and tap <span class="k">Where is this camera phone?</span>, or tap <span class="k">Location</span> in the live view.</li>
+  </ol>
+  <p>The dot is the phone, and the circle is how sure it is. Tap <span class="k">Open in Google Maps</span> for directions, or <span class="k">Check again</span> for a fresh position.</p>
+  <p>The camera phone updates its position about every 15 minutes, and your phone remembers the last one. If the camera goes offline, tap <span class="k">Last location</span> on its card.</p>
+  <ul>
+    <li>Only phones that know the camera’s password can see it. People you share the camera with can’t.</li>
+    <li>If the camera phone is switched off, you see the last place it was, not where it is now.</li>
+    <li>Only use this on phones that are yours. While it’s on, the camera phone’s notification says its location is shared.</li>
+  </ul>
 </section>
 
 <section id="alerts">
@@ -351,7 +389,7 @@
   <div class="note warn"><b>Keep the account QR code private.</b> It opens your whole account, with every camera in it.</div>
   <h3>Remove a phone</h3>
   <p>Under <b>My account</b>, tap the bin beside the phone. If it was lost or stolen, also change your camera passwords, because it may still have the old ones.</p>
-  <div class="note warn"><b>Deleting affects every linked phone.</b> If you remove a camera on one phone, it goes from all of them. The same is true of <b>Remove all cameras from this phone</b> in Settings. To clear just one phone, tap <span class="k">Remove this phone from the account</span> first.</div>
+  <div class="note warn"><b>Removing a camera removes it everywhere.</b> If you remove one camera on one phone, it goes from every linked phone. <b>Remove all cameras from this phone</b> in Settings is different: it clears only that phone, and takes it out of the account.</div>
 </section>
 
 <section id="family">
@@ -400,7 +438,7 @@
     <li><b>Help:</b> this manual and the Ladon website.</li>
     <li><b>Security › Lock Ladon with a PIN</b> and <b>Unlock with fingerprint too:</b> see <a href="#lock">Lock Ladon</a>.</li>
     <li><b>Use this phone as a camera</b> or <b>Go to the start screen:</b> switch what this phone is doing.</li>
-    <li><b>Remove all cameras from this phone:</b> clears your camera list. If you use a Ladon account, it clears it on <b>every linked phone</b>.</li>
+    <li><b>Remove all cameras from this phone:</b> clears your camera list on this phone only. If this phone is linked to a Ladon account, it leaves the account first, so your other phones keep their cameras.</li>
     <li><b>About:</b> the full-body Ladon dragon, the version of Ladon you have, privacy information and credits, with the <a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> logo at the bottom.</li>
   </ul>
 </section>
@@ -447,7 +485,8 @@
     <li>Recordings and photos are only saved on your own phone.</li>
     <li>Your camera password, camera code and guest codes are what protect your camera. Keep them private, remove guests you no longer want, and use <span class="k">New code</span> if your main code gets out.</li>
     <li>Ladon is free and shows ads from Google AdMob. Google may use your phone’s advertising ID and basic device information to choose and measure ads. You can reset or delete your advertising ID in your phone’s Settings › Google › Ads (or Settings › Privacy › Ads).</li>
-    <li>Ladon asks for the camera and microphone (to stream), and storage on older Android versions (to save recordings).</li>
+    <li><b>Location</b> is off unless you switch it on for a camera phone. It goes only to phones that know that camera’s password, never to us. Maps come from OpenStreetMap.</li>
+    <li>Ladon asks for the camera and microphone (to stream), location (only if you turn that on), and storage on older Android versions (to save recordings).</li>
   </ul>
   <p>Please respect the privacy of others. Let people in your home know where cameras are, and check the laws where you live about recording audio and filming areas outside your property.</p>
 </section>
@@ -466,6 +505,8 @@
     <li>Check the code matches the one on the camera phone. If someone tapped New code, you need to add the camera again. If it was a guest code, the owner may have removed it.</li>
     <li>Try switching your phone between Wi‑Fi and mobile data, then tap Try again.</li>
   </ul>
+  <h3>A camera won’t wake</h3>
+  <p>Check the camera phone is charged and online. If Android closed Ladon there, tap its notification. If your phone says to update Ladon on the camera phone, install the current version there.</p>
   <h3>A camera says “Password needed”</h3>
   <p>Tap <span class="k">Enter password</span> and type the camera’s password. If it was changed on the camera, use the new one.</p>
   <h3>“Too many wrong passwords”</h3>
@@ -504,11 +545,12 @@
   <p>Ladon doesn’t update through the Play Store. To update, download the latest version from the website and install it over the top, on each phone. Your cameras and settings stay. You can see which version you have in Settings › About.</p>
   <p>After updating a camera phone, stop the camera and start it again.</p>
   <div class="note warn">If you see “App not installed”, you have a very early test version of Ladon. Uninstall it, install the new version, and add your cameras again.</div>
+  <p>Questions or problems? Email <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>.</p>
 </section>
 
 <section id="tv">
-  <h2>Ladon on TV (in testing)</h2>
-  <div class="note"><b>You can’t download this yet.</b> The TV version is still being tested. This section shows how it will work, and details may change. <a href="tv.html">Which TVs will it work on?</a></div>
+  <h2>Ladon on TV (beta)</h2>
+  <div class="note"><b>The TV version is a beta.</b> <a href="tv.html">Download it, see how to install it, and check which TVs it works on</a>.</div>
   <p>On a TV, Ladon is a viewer. It opens on a wall of live cameras and you control it with the TV remote.</p>
   <h3>Link your phone</h3>
   <ol>
@@ -534,15 +576,6 @@
   </ul>
 </section>
 
-<section id="coming">
-<h2>Coming soon</h2>
-  <p>These are being worked on. They aren’t in a version you can download yet.</p>
-  <ul>
-    <li><a href="#tv">Ladon on your TV</a></li>
-    <li>A <b>Wake</b> button, to wake a camera phone that has gone quiet from your own phone</li>
-  </ul>
-  <p>Questions or problems? Email <a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a>.</p>
-</section>
 
 </main>
 </div>
@@ -550,7 +583,7 @@
 </main>
 <footer class="site band">
   <div class="wrap fwrap">
-    <div class="fcol fbrand"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="30" height="30"><b>LADON</b></a><p>Turn a spare Android phone into a home security camera. Free, with no sign-up.</p><p class="fmeta">Android 7.0 or newer · Free beta · No sign-up · Video goes straight between your phones, encrypted.</p><ul class="fcontact"><li><a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> · Loveland, Colorado, United States</li><li><a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a></li><li>Last updated <time data-updated datetime="2026-12-05">December 5, 2026</time></li></ul></div>
+    <div class="fcol fbrand"><a class="brand" href="index.html"><img src="favicon.png" alt="" width="30" height="30"><b>LADON</b></a><p>Turn a spare Android phone into a home security camera. Free, with no sign-up.</p><p class="fmeta">Android 7.0 or newer · Free · No sign-up · Video goes straight between your phones, encrypted.</p><ul class="fcontact"><li><a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a> · Loveland, Colorado, United States</li><li><a href="mailto:ghosted.technologies@proton.me">ghosted.technologies@proton.me</a></li><li>Last updated <time data-updated datetime="2026-12-05">December 5, 2026</time></li></ul></div>
     <div class="fcol"><h4>Product</h4><a href="index.html">Home</a><a href="downloads.html">Downloads</a><a href="features.html">Features</a><a href="manual.html">Manual</a><a href="tv.html">Ladon on TV</a></div>
     <div class="fcol"><h4>Help</h4><a href="about.html">About Us</a><a href="support.html">Support</a><a href="donate.html">Donate</a><a href="mailto:ghosted.technologies@proton.me">Email us</a><a href="sitemap.xml">Sitemap</a></div>
     <div class="fcol"><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>

@@ -304,3 +304,5 @@ footer.site .fcontact li{margin:0}
 a.card.link{transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease}
 a.card.link:hover,a.card.link:active{transform:translateY(-2px);border-color:var(--pink);box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 18px rgba(232,51,143,.22)}
 .card.lit,.step.lit,.plat.lit,.flow>div.lit{transform:translateY(-2px);border-color:rgba(232,51,143,.55);box-shadow:0 10px 28px rgba(0,0,0,.45),0 0 18px rgba(232,51,143,.18)}
+.sha code{font-size:12px;overflow-wrap:anywhere}
+.btn[aria-busy=true]{pointer-events:none;filter:saturate(.6)}

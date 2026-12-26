@@ -25,3 +25,21 @@ t.textContent=d.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'num
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();})();
 document.addEventListener('touchstart',function(){},{passive:true});
 (function(){var sel='.card,.step,.plat,.flow>div,.item,.panel,.tier';var cur=null;document.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;var t=e.target.closest(sel);if(cur&&cur!==t)cur.classList.remove('lit');if(t){t.classList.add('lit');cur=t;}},{passive:true});})();
+
+// Big downloads. This site can't hold a file over 100 MB, so the Windows and Mac apps are stored in pieces.
+// Fetch the pieces, check each one against its SHA-256, join them and save the finished file.
+(function(){document.querySelectorAll('a[data-parts]').forEach(function(a){
+  var label=a.textContent,busy=false;
+  a.addEventListener('click',async function(e){e.preventDefault();if(busy)return;busy=true;a.setAttribute('aria-busy','true');
+    var sums=a.dataset.sha.split(','),total=+a.dataset.size,got=0,out=[];
+    try{for(var i=0;i<sums.length;i++){
+      var r=await fetch(a.dataset.parts+'.'+String(i+1).padStart(3,'0'));if(!r.ok)throw new Error('HTTP '+r.status);
+      var bits=[],rd=r.body.getReader();for(;;){var x=await rd.read();if(x.done)break;bits.push(x.value);got+=x.value.length;a.textContent='Downloading… '+Math.min(99,Math.floor(got/total*100))+'%';}
+      var b=new Blob(bits),h=await crypto.subtle.digest('SHA-256',await b.arrayBuffer());
+      h=Array.from(new Uint8Array(h)).map(function(n){return n.toString(16).padStart(2,'0')}).join('');
+      if(h!==sums[i])throw new Error('damaged');out.push(b);}
+      var u=URL.createObjectURL(new Blob(out,{type:'application/octet-stream'})),l=document.createElement('a');l.href=u;l.download=a.dataset.name;document.body.appendChild(l);l.click();l.remove();
+      setTimeout(function(){URL.revokeObjectURL(u)},120000);a.textContent='Downloaded. Check your Downloads folder';
+      setTimeout(function(){a.textContent=label},8000);
+    }catch(err){a.textContent=err.message==='damaged'?'The download was damaged. Click to try again':'Download stopped. Click to try again';}
+    busy=false;a.removeAttribute('aria-busy');});});})();
