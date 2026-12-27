@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@700&display=swap">
-<link rel="stylesheet" href="site.css?v=22">
+<link rel="stylesheet" href="site.css?v=23">
 <script src="site.js?v=9" defer></script>
 </head>
 <body>
@@ -27,7 +27,7 @@
       <p class="muted" style="margin:0 0 6px"><a href="downloads.html">‹ All downloads</a></p>
       <h1 class="ptitle">Ladon for iPhone</h1>
       <p class="lead">Ladon isn’t on the App Store yet, so you install it from your computer with a free tool called Sideloadly. It takes about 10 minutes the first time.</p>
-      <div class="btns"><a class="btn" id="ipaBtn" href="downloads/Ladon-iphone-latest.ipa" download>Download Ladon for iPhone</a><a class="btn ghost" href="downloads/Ladon-iPhone-Install-Steps.pdf" download>Download these steps (PDF)</a></div>
+      <div class="btns"><a class="btn" id="ipaBtn" href="downloads/Ladon-iphone-latest.ipa" download data-size="14195200" data-sha="979eb657cf38cb003d4c264f1bcfb44346d97876cfb5f23721fae06d65b519d3">Download Ladon for iPhone</a><a class="btn ghost" href="downloads/Ladon-iPhone-Install-Steps.pdf" download data-size="96507" data-sha="f6fe57685d32279d2565dcceb4cf3cfdcc7b758af0e7284693074b3391e71364">Download these steps (PDF)</a></div>
       <p class="muted" style="margin-top:10px;font-size:14px">Version 0.3.22 beta · about 14 MB · free during beta, then $1.99 a month (<a href="#apple-pricing">why</a>) · download it on your computer, not the iPhone</p>
       <h3 style="margin-top:28px" id="steps">Installing it with Sideloadly</h3>
       <ol class="install">
@@ -75,7 +75,7 @@
     <li>Drag the Ladon file onto Sideloadly, enter your Apple ID, tick <b>Auto refresh</b>, click <b>Start</b>.</li>
     <li>On the iPhone: <b>Settings › General › VPN &amp; Device Management</b>, tap your email, <b>Trust</b>.</li>
   </ol>
-  <div class="btns"><a class="btn" href="downloads/Ladon-iPhone-Install-Steps.pdf" download>Download the full steps (PDF)</a><button class="btn ghost" type="button" id="iosDlgClose">See the steps on this page</button></div>
+  <div class="btns"><a class="btn" href="downloads/Ladon-iPhone-Install-Steps.pdf" download data-size="96507" data-sha="f6fe57685d32279d2565dcceb4cf3cfdcc7b758af0e7284693074b3391e71364">Download the full steps (PDF)</a><button class="btn ghost" type="button" id="iosDlgClose">See the steps on this page</button></div>
 </dialog>
 <script>
 (function(){var b=document.getElementById('ipaBtn'),d=document.getElementById('iosDlg'),c=document.getElementById('iosDlgClose');
@@ -94,5 +94,5 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
   </div>
   <div class="wrap fbottom"><span>&copy; 2026 <a href="https://petedjenkinsauthor.github.io/ghosted-technologies/">ghosted.technologies</a>. All rights reserved.</span></div>
 </footer>
-</body>
+<script src="dl.js?v=1"></script></body>
 </html>
