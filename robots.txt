@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-
+Allow: /app-ads.txt
 Sitemap: https://petedjenkinsauthor.github.io/ladon/sitemap.xml
